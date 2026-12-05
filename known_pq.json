@@ -1,0 +1,93 @@
+{
+  "_ghi_chu": "Dữ liệu nghiên cứu thủ công, cập nhật 2026-12-05. Bước 5 ưu tiên dữ liệu này hơn kết quả quét từ khóa. Tự thêm/sửa coin theo cùng mẫu. status: live = đã chạy trên mạng chính, testnet = đang thử/sắp ra, roadmap = mới có lộ trình.",
+  "near": {
+    "status": "live",
+    "summary": "Chữ ký ML-DSA (FIPS 204) chạy trên mạng chính từ 20/7/2026, đổi khóa tài khoản bằng 1 giao dịch, giữ nguyên địa chỉ.",
+    "hash_based": false, "lattice": true, "agility": true,
+    "sources": ["https://cryptobriefing.com/near-protocol-post-quantum-key-support/"]
+  },
+  "nervos-network": {
+    "status": "live",
+    "summary": "Mã hóa là Lock Script chạy trên máy ảo, thay được không cần fork. Đã có lock script SPHINCS+ (hàm băm) và ví Quantum Purse.",
+    "hash_based": true, "lattice": false, "agility": true,
+    "sources": ["https://docs.nervos.org/docs/ckb-features/native-quantum-resistance"]
+  },
+  "algorand": {
+    "status": "live",
+    "summary": "Falcon dùng cho state proofs; tài khoản hậu lượng tử gốc trong bản phát hành Q3/2026; mục tiêu toàn diện cuối 2027. Tầng đồng thuận vẫn dùng chữ ký cũ.",
+    "hash_based": false, "lattice": true, "agility": true,
+    "sources": ["https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap"]
+  },
+  "solana": {
+    "status": "live",
+    "summary": "Ví Winternitz (hàm băm, tùy chọn) từ 1/2025; Falcon đang thử trên client Anza và Firedancer. Lưu ý lỗi checksum ở thư viện solana-winternitz v0.1 (công bố 1/12/2026).",
+    "hash_based": true, "lattice": true, "agility": false,
+    "sources": ["https://solana.com/news/quantum-readiness", "https://solanacompass.com/news/winternitz-shield-solana-foundation-researcher-releases-tool-for-the-missing-checksum-in-solana-winternitz-v01"]
+  },
+  "sui": {
+    "status": "testnet",
+    "summary": "ML-DSA-65 cho tài khoản + SLH-DSA (hàm băm) cho két giá trị cao. Két lên mạng chính cuối 2026, tài khoản Q1/2027. Giữ nguyên địa chỉ.",
+    "hash_based": true, "lattice": true, "agility": true,
+    "sources": ["https://www.sui.io/blog/making-sui-quantum-ready"]
+  },
+  "tron": {
+    "status": "testnet",
+    "summary": "Chữ ký hậu lượng tử đã chạy trên testnet Nile (10/2026); lên mạng chính cần đề xuất quản trị.",
+    "hash_based": false, "lattice": true, "agility": false,
+    "sources": ["https://cointelegraph.com/news/justin-sun-says-trons-post-quantum-cryptography-has-gone-live-on-testnet"]
+  },
+  "zcash": {
+    "status": "testnet",
+    "summary": "Dự kiến nâng cấp tháng 1/2027 thêm chữ ký hàm băm cho địa chỉ công khai.",
+    "hash_based": true, "lattice": false, "agility": false,
+    "sources": ["https://www.coindesk.com/tech/2026/05/08/zcash-to-roll-out-quantum-recoverable-wallets-within-a-month-go-quantum-proof-by-2027"]
+  },
+  "aptos": {
+    "status": "roadmap",
+    "summary": "Đề xuất AIP-137 thêm lựa chọn chữ ký hậu lượng tử; Coinbase đánh giá chuẩn bị tốt.",
+    "hash_based": false, "lattice": false, "agility": true,
+    "sources": ["https://cointelegraph.com/news/aptos-introduces-post-quantum-signatures-proposal"]
+  },
+  "ethereum": {
+    "status": "roadmap",
+    "summary": "leanXMSS (hàm băm) cho validator, account abstraction gốc (EIP-8141) để đổi chữ ký; mục tiêu 12/2029.",
+    "hash_based": true, "lattice": false, "agility": true,
+    "sources": ["https://ethereum.org/roadmap/future-proofing/", "https://pq.ethereum.org/"]
+  },
+  "starknet": {
+    "status": "roadmap",
+    "summary": "Bằng chứng STARK dựa trên hàm băm; tài khoản dạng account abstraction, có thể thay chữ ký.",
+    "hash_based": true, "lattice": false, "agility": true,
+    "sources": []
+  },
+  "bitcoin": {
+    "status": "roadmap",
+    "summary": "BIP-360 (P2MR) đã vào kho đề xuất 2/2026, chưa kích hoạt; ước tính chuyển đổi mất nhiều năm.",
+    "hash_based": false, "lattice": false, "agility": false,
+    "sources": ["https://crypto.news/bitcoin-is-going-quantum-proof-inside-bip-360-and-the-migration/"]
+  },
+  "hedera-hashgraph": {
+    "status": "roadmap",
+    "summary": "SHA-384 và AES-256 đã an toàn hậu lượng tử; chữ ký thì chưa.",
+    "hash_based": false, "lattice": false, "agility": false,
+    "sources": ["https://hedera.com/blog/post-quantum-cryptography-and-blockchain/"]
+  },
+  "cardano": {
+    "status": "roadmap",
+    "summary": "Mới ở mức thảo luận/lộ trình.",
+    "hash_based": false, "lattice": false, "agility": false,
+    "sources": []
+  },
+  "ripple": {
+    "status": "roadmap",
+    "summary": "Lộ trình 4 giai đoạn, nhắm chuyển hẳn sang hậu lượng tử năm 2028.",
+    "hash_based": false, "lattice": false, "agility": false,
+    "sources": []
+  },
+  "quantum-resistant-ledger": {
+    "status": "live",
+    "summary": "Mọi giao dịch ký bằng XMSS (hàm băm) từ 2018. Thường không có trên Binance.",
+    "hash_based": true, "lattice": false, "agility": false,
+    "sources": []
+  }
+}
