@@ -19,6 +19,7 @@ STATUS_LABEL = {
     "live": "Đã chạy mạng chính",
     "testnet": "Đang thử / sắp ra",
     "roadmap": "Mới có lộ trình",
+    "research": "Chỉ nghiên cứu / bản nháp",
 }
 
 

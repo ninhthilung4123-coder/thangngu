@@ -1,58 +1,88 @@
 {
-  "_ghi_chu": "Dữ liệu nghiên cứu thủ công, cập nhật 2026-12-05. Bước 5 ưu tiên dữ liệu này hơn kết quả quét từ khóa. Tự thêm/sửa coin theo cùng mẫu. status: live = đã chạy trên mạng chính, testnet = đang thử/sắp ra, roadmap = mới có lộ trình.",
+  "_ghi_chu": "Dữ liệu nghiên cứu thủ công, cập nhật 2026-12-05 theo báo cáo 'Layer 1 Binance chống lượng tử' (reports/ và research_notes/). Bước 5 ưu tiên dữ liệu này hơn kết quả quét từ khóa. Tự thêm/sửa coin theo cùng mẫu, mỗi mục phải có nguồn. status: live = đã chạy trên mạng chính (thường chỉ cho tài khoản tự chọn, tầng đồng thuận vẫn dùng mật mã cũ), testnet = đang thử trên testnet/devnet/sắp ra, roadmap = có lộ trình chính thức, research = chỉ nghiên cứu / đề xuất nháp chưa được chấp nhận. Các cờ hash_based/lattice/agility ghi theo thuật toán đã triển khai hoặc đã được nêu đích danh trong kế hoạch.",
   "near": {
     "status": "live",
-    "summary": "Chữ ký ML-DSA (FIPS 204) chạy trên mạng chính từ 20/7/2026, đổi khóa tài khoản bằng 1 giao dịch, giữ nguyên địa chỉ.",
+    "summary": "ML-DSA-65 (FIPS 204) chạy trên mạng chính từ 20/7/2026 (bản 2.13). Mọi tài khoản đổi khóa được qua NEAR CLI, giữ nguyên địa chỉ; thử nghiệm của Fireblocks cần 2 giao dịch. Khóa validator/tầng đồng thuận vẫn dùng đường cong cũ, mục tiêu cuối 2027.",
     "hash_based": false, "lattice": true, "agility": true,
-    "sources": ["https://cryptobriefing.com/near-protocol-post-quantum-key-support/"]
+    "sources": ["https://cryptobriefing.com/near-protocol-post-quantum-key-support/", "https://www.fireblocks.com/blog/post-quantum-key-rotation-ml-dsa-near", "https://www.mitrade.com/insights/news/live-news/article-3-2029401-20260825"]
   },
   "nervos-network": {
     "status": "live",
-    "summary": "Mã hóa là Lock Script chạy trên máy ảo, thay được không cần fork. Đã có lock script SPHINCS+ (hàm băm) và ví Quantum Purse.",
+    "summary": "Mã hóa là Lock Script chạy trên CKB-VM, thay được không cần fork. Lock script SPHINCS+ (FIPS 205, hàm băm) triển khai trên mạng chính từ 2025, mã đã được ScaleBit kiểm toán; ví Quantum Purse (cộng đồng làm, tùy chọn, mỗi cell tối thiểu 73 CKB) từ 2/2026. Dữ liệu mâu thuẫn: một README cũ ghi code_hash mạng chính là 'not deployed'.",
     "hash_based": true, "lattice": false, "agility": true,
-    "sources": ["https://docs.nervos.org/docs/ckb-features/native-quantum-resistance"]
+    "sources": ["https://docs.nervos.org/docs/ckb-features/native-quantum-resistance", "https://chainwire.org/2026/02/02/nervos-ckb-adapts-with-post-quantum-protection-via-sphincs/", "https://awesome.ecosyste.ms/projects/github.com%2Fcryptape%2Fquantum-resistant-lock-script", "https://talk.nervos.org/t/quantum-purse-ama-recap-questions-welcome-ama/9828"]
   },
   "algorand": {
     "status": "live",
-    "summary": "Falcon dùng cho state proofs; tài khoản hậu lượng tử gốc trong bản phát hành Q3/2026; mục tiêu toàn diện cuối 2027. Tầng đồng thuận vẫn dùng chữ ký cũ.",
+    "summary": "Tài khoản Falcon-1024 (lattice, tùy chọn) chạy trên mạng chính từ v5.0.0 ngày 16/8/2026, có SDK, AlgoKit và ví Pera hỗ trợ; State Proofs dùng Falcon từ 2022. Falcon-512 và multisig hậu lượng tử (hứa cuối 2026) chưa xác nhận ra mắt. Tầng đồng thuận (VRF/Ed25519) vẫn cổ điển, mục tiêu cuối 2027.",
     "hash_based": false, "lattice": true, "agility": true,
-    "sources": ["https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap"]
+    "sources": ["https://algorand.co/blog/algorand-v5.0.0-is-here.-heres-what-it-means-for-you", "https://algorand.co/technology/post-quantum", "https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap", "https://forklog.com/en/algorand-unveils-post-quantum-security-plan-for-2027/"]
+  },
+  "bitcoin-cash": {
+    "status": "live",
+    "summary": "Két Quantumroot (tùy chọn, cấp script trên CashVM) chạy trên mạng chính từ nâng cấp Layla 15/5/2026; chỉ bảo vệ ai chủ động chuyển tiền vào. CHIP-2026-06 thêm chữ ký hậu lượng tử và chữ ký lai ở cấp giao thức: trình xác minh chạy trên chipnet từ 14/8/2026, lock-in 15/11/2026 (chưa rõ kết quả), mục tiêu mạng chính 15/5/2027. Chưa rõ thuật toán cụ thể của Quantumroot, chưa có kiểm toán công khai.",
+    "hash_based": false, "lattice": false, "agility": true,
+    "sources": ["https://thequantuminsider.com/2026/05/26/bitcoin-quantumroot-vaults-go-live-on-cashvm-upgrade-unlocks-turing-complete-defi-on-l1-with-cashtokens/", "https://thequantuminsider.com/2026/11/05/bitcoin-cash-proposal-seeks-path-to-quantum-resistant-transactions/", "https://cryptoticker.io/en/bitcoin-cash-quantum-signatures-lock-in/", "https://www.tradingview.com/news/coinmarketcal:e48784afa094b:0-bitcoin-cash-post-quantum-verifier-goes-live-on-bch-chipnet-14-aug-2026/"]
+  },
+  "stellar": {
+    "status": "live",
+    "summary": "Protocol 30 'Bell' (CAP-87) thêm hàm xác minh ML-DSA-44/65 vào Soroban, bỏ phiếu mạng chính 23/11/2026 (báo chí đưa tin đã kích hoạt, chưa đối chiếu được thông báo chính thức của SDF). Chỉ áp dụng cho tài khoản hợp đồng Soroban, chuyển sang không đổi địa chỉ hay số dư; chữ ký giao dịch gốc vẫn là Ed25519. Đổi khóa giữ địa chỉ dự kiến 2027.",
+    "hash_based": false, "lattice": true, "agility": true,
+    "sources": ["https://stellar.org/blog/foundation-news/introducing-the-quantum-preparedness-plan", "https://crypto.news/stellar-protocol-30-bell-upgrade-goes-live-on-testnet-ahead-of-mainnet-vote/", "https://coingape.com/block-of-fame/pulse/stellar-activates-bell-protocol-30-upgrade-begins-work-on-quantum-resistant-signatures/", "https://phemex.com/news/article/stellar-deploys-postquantum-signatures-via-protocol-30-plans-key-rotation-without-address-change-in-2027-101820", "https://blockonomi.com/is-stellar-xlm-going-quantum-resistant-here-is-what-the-new-roadmap-says/"]
   },
   "solana": {
     "status": "live",
-    "summary": "Ví Winternitz (hàm băm, tùy chọn) từ 1/2025; Falcon đang thử trên client Anza và Firedancer. Lưu ý lỗi checksum ở thư viện solana-winternitz v0.1 (công bố 1/12/2026).",
+    "summary": "'Đã chạy' chỉ áp dụng cho két Winternitz (hàm băm) tùy chọn ở cấp ứng dụng (Blueshift), không phải nâng cấp giao thức. Thư viện solana-winternitz v0.1.x thiếu checksum (chữ ký có thể bị sửa thành chữ ký hợp lệ cho thông điệp khác); bản sửa 0.2.0/0.3.0 (14/11/2026) chưa được kiểm toán. Falcon đã có trong mã Anza và Firedancer nhưng CHƯA bật; chưa có kế hoạch đổi giao thức ngay.",
     "hash_based": true, "lattice": true, "agility": false,
-    "sources": ["https://solana.com/news/quantum-readiness", "https://solanacompass.com/news/winternitz-shield-solana-foundation-researcher-releases-tool-for-the-missing-checksum-in-solana-winternitz-v01"]
+    "sources": ["https://solana.com/news/quantum-readiness", "https://solanacompass.com/news/winternitz-shield-solana-foundation-researcher-releases-tool-for-the-missing-checksum-in-solana-winternitz-v01", "https://cointelegraph.com/news/solana-introduces-post-quantum-solution-falcon-on-two-validator-clients"]
   },
   "sui": {
     "status": "testnet",
-    "summary": "ML-DSA-65 cho tài khoản + SLH-DSA (hàm băm) cho két giá trị cao. Két lên mạng chính cuối 2026, tài khoản Q1/2027. Giữ nguyên địa chỉ.",
+    "summary": "ML-DSA-65 (lattice) làm chữ ký gốc cho tài khoản, đã bật trên testnet 26/11/2026, mạng chính dự kiến Q1/2027. SLH-DSA-SHA2-128s (hàm băm) chạy trong hợp đồng Move làm két cho tài sản giá trị cao, hứa lên mạng chính trong 2026 nhưng chưa xác nhận. Address alias cho phép đổi sang khóa hậu lượng tử, giữ nguyên địa chỉ.",
     "hash_based": true, "lattice": true, "agility": true,
-    "sources": ["https://www.sui.io/blog/making-sui-quantum-ready"]
+    "sources": ["https://www.sui.io/blog/making-sui-quantum-ready", "https://theblock.co/news/web3/2026-08-06-sui-post-quantum-signature-scheme-410968", "https://www.analyticsinsight.net/news/sui-prepares-quantum-safe-accounts-without-new-wallet-addresses", "https://www.tokenpost.com/news/technology/67933"]
   },
   "tron": {
     "status": "testnet",
-    "summary": "Chữ ký hậu lượng tử đã chạy trên testnet Nile (10/2026); lên mạng chính cần đề xuất quản trị.",
+    "summary": "Proposal 20628 kích hoạt chữ ký hậu lượng tử trên testnet Nile ngày 2–3/7/2026 (bản 4.8.2.3-PQ1 tháng 10/2026 là bản cập nhật sau). Nguồn mâu thuẫn về thuật toán: chỉ FN-DSA-512 (Falcon) hay thêm ML-DSA-44. Lời hứa lên mạng chính trong Q3/2026 đã trễ; mạng chính cần đề xuất quản trị, chưa có ngày.",
     "hash_based": false, "lattice": true, "agility": false,
-    "sources": ["https://cointelegraph.com/news/justin-sun-says-trons-post-quantum-cryptography-has-gone-live-on-testnet"]
+    "sources": ["https://cointelegraph.com/news/justin-sun-says-trons-post-quantum-cryptography-has-gone-live-on-testnet", "https://www.cryptotimes.io/2026/07/03/justin-suns-tron-activates-quantum-resistant-signatures-on-nile-testnet/", "https://www.kucoin.com/news/flash/tron-launches-quantum-resistant-signatures-on-testnet", "https://coinedition.com/tron-pioneers-post-quantum-security-with-new-nile-testnet-upgrade/", "https://www.theblock.co/post/397572/justin-sun-says-tron-launching-post-quantum-upgrade-plan"]
   },
-  "zcash": {
+  "bittensor": {
     "status": "testnet",
-    "summary": "Dự kiến nâng cấp tháng 1/2027 thêm chữ ký hàm băm cho địa chỉ công khai.",
-    "hash_based": true, "lattice": false, "agility": false,
-    "sources": ["https://www.coindesk.com/tech/2026/05/08/zcash-to-roll-out-quantum-recoverable-wallets-within-a-month-go-quantum-proof-by-2027"]
+    "summary": "Ví hậu lượng tử thêm ML-DSA-65, Falcon-512 và Falcon-1024 cho hotkey/coldkey (chuyển TAO, staking, đặt trọng số, multisig, proxy), kèm xoay khóa tự động tùy chọn (khóa vĩnh viễn 0,2 TAO). Code merge vào nhánh release-487 ngày 27/10/2026 nhưng CHƯA xác nhận đã bật trên mạng chính Finney (ghi chú runtime 490–498 không nhắc tới); các bản sửa 'pq-wallet audit' vẫn đang merge 3–4/12/2026. Chỉ nâng lên live khi xác nhận runtime trên Finney.",
+    "hash_based": false, "lattice": true, "agility": true,
+    "sources": ["https://cryptobriefing.com/bittensor-quantum-resistant-wallet-signatures/", "https://phemex.com/news/article/bittensor-launches-quantumresistant-wallet-with-postquantum-signatures-and-automatic-key-rotation-102630", "https://www.odaily.news/en/newsflash/531693", "https://github.com/opentensor/subtensor/releases", "https://github.com/opentensor/subtensor/commits/main"]
   },
   "aptos": {
+    "status": "testnet",
+    "summary": "AIP-137 (đã được chấp nhận) thêm SLH-DSA-SHA2-128s (FIPS 205, hàm băm) làm chữ ký tùy chọn, hỗ trợ chữ ký lai qua MultiKey; Ed25519 vẫn mặc định. Tính đến cuối 10/2026 mới chạy trên devnet (xếp vào 'testnet'), cần thêm một phiếu quản trị riêng để bật. Chữ ký ~7.856 byte, lớn gấp ~82 lần Ed25519.",
+    "hash_based": true, "lattice": false, "agility": true,
+    "sources": ["https://gregnazario.github.io/AIPs/aips/137/", "https://cryptobriefing.com/aptos-aip-137-post-quantum-signatures/", "https://cointelegraph.com/news/aptos-introduces-post-quantum-signatures-proposal", "https://en.cryptonomist.ch/2025/12/19/aptos-post-quantum-slh-dsa/"]
+  },
+  "tezos": {
+    "status": "testnet",
+    "summary": "Ushuaia (30/6/2026) thêm loại tài khoản tz5 dùng ML-DSA-44 nhưng TẮT mặc định trên mạng chính (cờ tz5_account_enable); muốn bật cần đề xuất giao thức và bỏ phiếu mới. Quantumnet (testnet thử nghiệm, 9/2026) thử XMSS (hàm băm) cho chữ ký đồng thuận, gộp bằng STARK; chưa có mốc lên mạng chính. Tự sửa đổi giao thức on-chain nên đổi chữ ký không cần hard fork.",
+    "hash_based": true, "lattice": true, "agility": true,
+    "sources": ["https://octez.tezos.com/docs/protocols/025_ushuaia.html", "https://thequantuminsider.com/2026/09/24/tezos-launches-quantumnet-post-quantum-testnet/", "https://forklog.com/en/news/tezos-launches-quantumnet-post-quantum-testnet", "https://ourcryptotalk.com/news/tezos-post-quantum-accounts-tz5"]
+  },
+  "zcash": {
     "status": "roadmap",
-    "summary": "Đề xuất AIP-137 thêm lựa chọn chữ ký hậu lượng tử; Coinbase đánh giá chuẩn bị tốt.",
-    "hash_based": false, "lattice": false, "agility": true,
-    "sources": ["https://cointelegraph.com/news/aptos-introduces-post-quantum-signatures-proposal"]
+    "summary": "Ironwood (NU6.3) kích hoạt 28/7/2026: ghi chú theo ZIP 2005 có định dạng 'quantum-recoverable', chỉ giúp lấy lại tiền sau khi có máy tính lượng tử, CHƯA phải chữ ký hậu lượng tử (bằng chứng và chữ ký vẫn có thể bị đe dọa). NU7 (6/11/2026) không có chữ ký hậu lượng tử. ZODL nhắm chống lượng tử đầy đủ trong khoảng 2027. Thông tin cũ 'chữ ký hàm băm tháng 1/2027' không có nguồn nên đã bỏ.",
+    "hash_based": false, "lattice": false, "agility": false,
+    "sources": ["https://www.theblock.co/news/ecosystems/2026-07-28-zcash-ironwood-upgrade-launching-new-shielded-pool-after-orchard-vulnerability-409934", "https://zcash.github.io/ironwood/concepts/quantum-recoverability.html", "https://blockonomi.com/zcash-advances-quantum-readiness-with-ironwoods-shielded-notes-upgrade/", "https://www.coindesk.com/tech/2026/05/08/zcash-to-roll-out-quantum-recoverable-wallets-within-a-month-go-quantum-proof-by-2027"]
+  },
+  "cosmos": {
+    "status": "roadmap",
+    "summary": "Cosmos SDK v0.55 + CometBFT v0.40 (~10/2026) hỗ trợ ML-DSA-65 cho cả khóa validator lẫn khóa tài khoản, chuyển bằng xoay khóa giữ danh tính validator. Nhưng Cosmos Hub (Gaia) vẫn chạy CometBFT v0.38.26 (24/11/2026) nên CHƯA kích hoạt; đồng thuận chỉ an toàn khi validator nắm ≥2/3 quyền biểu quyết đã xoay khóa.",
+    "hash_based": false, "lattice": true, "agility": true,
+    "sources": ["https://crypto-economy.com/cosmos-prepares-for-the-quantum-era-with-new-post-quantum-ledger-upgrade/", "https://cryptotimes.io/2026/10/08/cosmos-moves-to-post-quantum-cryptography-with-new-ledger-update", "https://docs.cosmos.network/sdk/latest/keys/post-quantum-keys", "https://docs.cosmos.network/sdk/latest/keys/migrate-validator-ml-dsa", "https://github.com/cosmos/gaia/commits/main"]
   },
   "ethereum": {
     "status": "roadmap",
-    "summary": "leanXMSS (hàm băm) cho validator, account abstraction gốc (EIP-8141) để đổi chữ ký; mục tiêu 12/2029.",
-    "hash_based": true, "lattice": false, "agility": true,
-    "sources": ["https://ethereum.org/roadmap/future-proofing/", "https://pq.ethereum.org/"]
+    "summary": "Nhóm Post-Quantum Security của Ethereum Foundation (từ 1/2026): chữ ký hàm băm kiểu leanXMSS cho validator; ML-DSA/SLH-DSA/Falcon qua precompile và account abstraction gốc (EIP-8141) để người dùng tự đổi chữ ký. Mục tiêu khoảng 2029, là mục tiêu kế hoạch chứ chưa phải cam kết.",
+    "hash_based": true, "lattice": true, "agility": true,
+    "sources": ["https://ethereum.org/roadmap/future-proofing/", "https://pq.ethereum.org/", "https://cointelegraph.com/news/ethereum-foundation-post-quantum-security-team"]
   },
   "starknet": {
     "status": "roadmap",
@@ -60,29 +90,65 @@
     "hash_based": true, "lattice": false, "agility": true,
     "sources": []
   },
-  "bitcoin": {
+  "ripple": {
     "status": "roadmap",
-    "summary": "BIP-360 (P2MR) đã vào kho đề xuất 2/2026, chưa kích hoạt; ước tính chuyển đổi mất nhiều năm.",
+    "summary": "Lộ trình chính thức 4 giai đoạn (20/4/2026): giai đoạn 3 thử chữ ký hậu lượng tử song song ECC trên devnet nửa cuối 2026 (chưa xác nhận đã chạy), giai đoạn 4 đưa chữ ký hậu lượng tử gốc lên mạng chính trước 2028 qua amendment. Chưa công bố chọn thuật toán nào.",
     "hash_based": false, "lattice": false, "agility": false,
-    "sources": ["https://crypto.news/bitcoin-is-going-quantum-proof-inside-bip-360-and-the-migration/"]
+    "sources": ["https://ripple.com/insights/post-quantum-readiness-on-the-xrp-ledger/", "https://www.theblock.co/news/business/2026-04-20-ripple-races-to-make-xrp-ledger-quantum-ready-as-computing-threat-turns-credible-398105", "https://cryptoslate.com/ripple-sets-2028-deadline-to-harden-xrpl-after-googles-quantum-research-sharpens-attack-risk/"]
   },
   "hedera-hashgraph": {
     "status": "roadmap",
-    "summary": "SHA-384 và AES-256 đã an toàn hậu lượng tử; chữ ký thì chưa.",
+    "summary": "Tài khoản và giao dịch vẫn dùng ECDSA secp256k1/Ed25519 (chưa chống lượng tử); SHA-384 và AES-256 đã an toàn. Lộ trình 4/2026 dùng FN-DSA (Falcon): TLS hậu lượng tử giữa node, ký sự kiện đồng thuận lai, di chuyển khóa người dùng năm 2027 sau khi FIPS 206 hoàn tất.",
+    "hash_based": false, "lattice": true, "agility": false,
+    "sources": ["https://hedera.com/blog/post-quantum-cryptography-and-blockchain/", "https://www.autheo.com/signals/hedera-post-quantum-cryptography-roadmap-april-2026"]
+  },
+  "bitcoin": {
+    "status": "research",
+    "summary": "Chỉ nghiên cứu: BIP-360 (P2MR) mới vào kho BIP dưới dạng bản nháp ngày 13/2/2026, chưa kích hoạt, và tự nó chưa thêm thuật toán chữ ký hậu lượng tử nào (đồng tác giả gọi là 'bước đầu'). BIP-361 đề xuất đóng băng coin ở địa chỉ dễ bị tấn công, bị chỉ trích là 'tịch thu'. Cần soft fork và nhiều năm chuyển đổi.",
     "hash_based": false, "lattice": false, "agility": false,
-    "sources": ["https://hedera.com/blog/post-quantum-cryptography-and-blockchain/"]
+    "sources": ["https://cointelegraph.com/news/bitcoin-s-quantum-upgrade-path-what-bip-360-changes-and-what-it-does-not", "https://bitcoinmagazine.com/news/bitcoin-advances-toward-quantum-resistance", "https://cointelegraph.com/news/bitcoin-devs-and-researchers-propose-freezing-quantum-vulnerable-coins-bip-361", "https://crypto.news/bitcoin-is-going-quantum-proof-inside-bip-360-and-the-migration/"]
+  },
+  "binancecoin": {
+    "status": "research",
+    "summary": "Báo cáo thử nghiệm khái niệm (14/5/2026): ML-DSA-44 cho chữ ký giao dịch + pqSTARK gộp phiếu đồng thuận; chữ ký phình từ 65 lên 2.420 byte, thông lượng chuyển tiền giảm ~40%. Chưa triển khai. Ngày 3/12/2026 BNB Chain thông báo testnet hậu lượng tử trong 4–8 tuần (chưa ra).",
+    "hash_based": false, "lattice": true, "agility": false,
+    "sources": ["https://www.bnbchain.org/en/blog/bsc-post-quantum-cryptography-migration-report", "https://cryptonews.net/news/blockchain/33852844/", "https://forklog.com/en/news/bnb-chain-team-sacrifices-speed-for-quantum-resilience"]
   },
   "cardano": {
-    "status": "roadmap",
-    "summary": "Mới ở mức thảo luận/lộ trình.",
+    "status": "research",
+    "summary": "Chỉ nghiên cứu: CIP-0197 (bảo vệ ví bằng bằng chứng ZK, không cần đổi địa chỉ) và đề xuất thêm hàm xác minh chữ ký hậu lượng tử vào Plutus đang được cộng đồng xem xét từ 8/2026; IOG có chương trình nghiên cứu. Hoskinson cảnh báo chuyển đổi quá sớm có thể làm mạng chậm ~10 lần.",
     "hash_based": false, "lattice": false, "agility": false,
-    "sources": []
+    "sources": ["https://coingape.com/cardano-opens-review-on-quantum-proof-wallet-cip-as-upgrade-2026-gains-momentum/", "https://yellow.com/news/cardano-ada-wallet-quantum-risk-cip-0197", "https://www.iog.io/news/cardano-vision-2026-the-research-program-securing-cardano", "https://cryptoslate.com/cardano-founder-outlines-post-quantum-security-strategy-amid-microsoft-chip-milestone/"]
   },
-  "ripple": {
-    "status": "roadmap",
-    "summary": "Lộ trình 4 giai đoạn, nhắm chuyển hẳn sang hậu lượng tử năm 2028.",
+  "polkadot": {
+    "status": "research",
+    "summary": "Chỉ nghiên cứu: Web3 Foundation có lộ trình nghiên cứu hậu lượng tử (Falcon, ML-DSA; thay VRF bằng beacon ngẫu nhiên hậu lượng tử) và bản nháp RFC tài khoản lai ML-DSA/Falcon + đường cong elliptic. Chưa có mốc thời gian được chấp nhận, chưa triển khai.",
+    "hash_based": false, "lattice": true, "agility": false,
+    "sources": ["https://forum.polkadot.network/t/post-quantum-cryptography-roadmap-for-polkadot-and-jam/13232", "https://polkadot-fellows.github.io/RFCs/new/0000-pq_accounts.html"]
+  },
+  "kusama": {
+    "status": "research",
+    "summary": "Bản nháp RFC tài khoản lai (ML-DSA/Falcon + đường cong elliptic) cho phép thử trên Kusama trước Polkadot, chấp nhận rủi ro rollback; một thread cũ đề xuất thử Falcon-512 cho đồng thuận. Chưa có runtime upgrade hay referendum nào nên xếp 'chỉ nghiên cứu'.",
+    "hash_based": false, "lattice": true, "agility": false,
+    "sources": ["https://polkadot-fellows.github.io/RFCs/new/0000-pq_accounts.html", "https://forum.polkadot.network/t/post-quantum-signatures/3456"]
+  },
+  "avalanche-2": {
+    "status": "research",
+    "summary": "Chỉ có ý tưởng ACP từ cộng đồng (AIP-QR-001, chuyển dần sang mật mã chống lượng tử), chưa được chấp nhận. CEO Ava Labs (10/2026) nói không có thay đổi giao thức trước mắt và không đưa mốc thời gian.",
     "hash_based": false, "lattice": false, "agility": false,
-    "sources": []
+    "sources": ["https://forum.avax.network/t/acp-idea-staged-transition-to-quantum-resistant-cryptography-aip-qr-001/7055", "https://cryptobriefing.com/ava-labs-backup-cryptography-ai-security/"]
+  },
+  "sei-network": {
+    "status": "research",
+    "summary": "SIP-5 mới là bản nháp: gắn khóa chống lượng tử vào tài khoản hiện có, giữ nguyên địa chỉ; chưa nêu thuật toán, chưa lên mạng chính. Sei thừa nhận ML-DSA xung đột với mục tiêu thông lượng cao.",
+    "hash_based": false, "lattice": false, "agility": false,
+    "sources": ["https://crypto-economy.com/sei-labs-outlines-sip-5-to-keep-network-accounts-safe-from-future-quantum-threats/", "https://dailycoin.com/sei-has-a-quantum-resistance-draft-algorands-got-receipts/", "https://blog.sei.io/research/building-giga-what-quantum-computing-means-for-high-performance-chains/"]
+  },
+  "monad": {
+    "status": "research",
+    "summary": "Bản cập nhật 8/2026 gọi nâng cấp xác thực tài khoản hậu lượng tử là 'bước đầu' của lộ trình; một đề xuất nháp cho phép xoay khóa (kể cả sang loại hậu lượng tử) mà giữ địa chỉ. Chưa nêu thuật toán, chưa có mốc thời gian.",
+    "hash_based": false, "lattice": false, "agility": false,
+    "sources": ["https://cryip.co/monad-proposes-wallet-upgrade-for-key-recovery-and-quantum-security", "https://monad.xyz/blog/monad-ecosystem-highlights-august-2026"]
   },
   "quantum-resistant-ledger": {
     "status": "live",

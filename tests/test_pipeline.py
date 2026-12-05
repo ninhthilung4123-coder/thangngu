@@ -127,7 +127,8 @@ def test_full_pipeline(sandbox, monkeypatch):
     assert s5["near"]["pq_status"] == "live"         # từ dữ liệu thủ công
     assert s5["abc-chain"]["pq_status"] == "signal_strong"
     assert s5["abc-chain"]["hash_based"] and s5["abc-chain"]["lattice"] and s5["abc-chain"]["multi_family"]
-    assert s5["bitcoin"]["pq_status"] == "roadmap"
+    assert s5["bitcoin"]["pq_status"] == "research"  # BIP-360 mới là bản nháp
+    assert s5["bitcoin"]["pq_label"] == "Chỉ nghiên cứu / bản nháp"
     # chữ 'ml-dsa' trong <script> của trang chủ không được tính
     assert "ml-dsa" not in s5["bitcoin"]["keyword_hits"]
 
@@ -147,6 +148,7 @@ def test_full_pipeline(sandbox, monkeypatch):
     assert rows["NEAR"]["ĐẠT TẤT CẢ"] == "Không"     # không giới hạn nguồn cung
     assert rows["DED"]["ĐẠT TẤT CẢ"] == "Không"      # chỉ quảng cáo + không còn hoạt động
     assert rows["DED"]["Còn hoạt động"] == "Không"
+    assert rows["BTC"]["ĐẠT TẤT CẢ"] == "Không"      # chỉ nghiên cứu thì không đạt, dù khan hiếm + còn hoạt động
     first_two = [r[headers.index("Mã")] for r in ws.iter_rows(min_row=2, max_row=3, values_only=True)]
     assert set(first_two) == {"SUI", "ABC"}          # coin đạt chuẩn nằm trên cùng
     check = [r for r in wb["Cần kiểm tra"].iter_rows(min_row=2, values_only=True)]
@@ -178,3 +180,36 @@ def test_parse_github_urls():
     got = parse_github(["https://github.com/near/nearcore.git", "https://github.com/near/nearcore",
                         "https://github.com/MystenLabs", "not a url"])
     assert got == [("near", "nearcore"), ("MystenLabs", None)]
+
+
+def test_known_pq_schema():
+    """known_pq.json đúng mẫu: status hợp lệ, có tóm tắt, cờ kiểu bool, có nguồn."""
+    from lib import store
+    from steps.s5_scan import STATUS_LABEL
+    from steps.s7_export import FILL, PQ_ORDER
+    # Hai mục cũ chưa có nguồn trong đợt nghiên cứu 05/12/2026, cần bổ sung khi kiểm chứng.
+    missing_sources_ok = {"starknet", "quantum-resistant-ledger"}
+    known = {k: v for k, v in store.load_known().items() if not k.startswith("_")}
+    assert known
+    for cid, v in known.items():
+        assert v["status"] in STATUS_LABEL, cid
+        assert v["status"] in PQ_ORDER and v["status"] in FILL, cid
+        assert v["summary"].strip(), cid
+        for flag in ("hash_based", "lattice", "agility"):
+            assert isinstance(v[flag], bool), (cid, flag)
+        assert isinstance(v["sources"], list), cid
+        assert all(u.startswith("https://") for u in v["sources"]), cid
+        if cid not in missing_sources_ok:
+            assert v["sources"], f"{cid} thiếu nguồn"
+
+
+def test_research_status_never_passes():
+    """Trạng thái 'research' có nhãn riêng, xếp sau 'roadmap' và không tính là đạt tiêu chí chống lượng tử."""
+    from steps.s5_scan import score_coin
+    from steps.s7_export import PQ_ORDER
+    known = {"status": "research", "summary": "Bản nháp", "hash_based": False, "lattice": False,
+             "agility": False, "sources": ["https://example.org"]}
+    r = score_coin({"description": ""}, None, "", known)
+    assert r["pq_status"] == "research" and r["pq_label"] == "Chỉ nghiên cứu / bản nháp"
+    assert r["evidence"] == "Nghiên cứu thủ công"
+    assert PQ_ORDER["roadmap"] < PQ_ORDER["research"] < PQ_ORDER["signal_weak"]

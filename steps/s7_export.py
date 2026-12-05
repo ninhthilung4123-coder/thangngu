@@ -12,10 +12,11 @@ from openpyxl.utils import get_column_letter
 import config
 from lib import store
 
-PQ_ORDER = {"live": 0, "testnet": 1, "signal_strong": 2, "roadmap": 3, "signal_weak": 4, "none": 5}
+PQ_ORDER = {"live": 0, "testnet": 1, "signal_strong": 2, "roadmap": 3, "research": 4,
+            "signal_weak": 5, "none": 6}
 FILL = {
     "live": "C6EFCE", "testnet": "E2F0D9", "signal_strong": "FFF2CC",
-    "roadmap": "FCE4D6", "signal_weak": "FFF9E6", "none": "FFFFFF",
+    "roadmap": "FCE4D6", "research": "FDF0E9", "signal_weak": "FFF9E6", "none": "FFFFFF",
 }
 YES, NO = "Có", "Không"
 
@@ -166,7 +167,7 @@ def run():
     lines = [
         f"Ngày chạy: {stamp}",
         "ĐẠT TẤT CẢ = (chống lượng tử: đã chạy / đang thử / có dấu hiệu mạnh) + có giới hạn nguồn cung + còn hoạt động.",
-        "Màu dòng: xanh đậm = đã chạy mạng chính, xanh nhạt = đang thử, vàng = có dấu hiệu từ khóa, cam = mới có lộ trình.",
+        "Màu dòng: xanh đậm = đã chạy mạng chính, xanh nhạt = đang thử, vàng = có dấu hiệu từ khóa, cam = mới có lộ trình, cam nhạt = chỉ nghiên cứu / bản nháp.",
         "Nguồn đánh giá 'Nghiên cứu thủ công' lấy từ file known_pq.json (đáng tin hơn). 'Quét từ khóa' chỉ là dấu hiệu, cần tự kiểm tra.",
         "Cột AI chỉ để tham khảo; AI có thể hiểu sai. Luôn mở link nguồn để xác nhận.",
         f"Còn hoạt động = có đẩy code lên GitHub trong {config.ACTIVE_DAYS} ngày, hoặc CoinGecko ghi nhận commit trong 4 tuần.",

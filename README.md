@@ -3,7 +3,7 @@
 Tool tự động quét **toàn bộ coin đang giao dịch spot trên Binance**, rồi xuất ra một file Excel có:
 
 - Coin nào là **chuỗi riêng (layer-1)**, coin nào là **token ăn theo** chuỗi khác
-- Mức **chuẩn bị chống lượng tử**: đã chạy / đang thử / có dấu hiệu / mới có lộ trình / chưa thấy
+- Mức **chuẩn bị chống lượng tử**: đã chạy / đang thử / có dấu hiệu / mới có lộ trình / chỉ nghiên cứu / chưa thấy
 - Có dùng **chữ ký hàm băm**, **lattice**, **đa nền toán**, **linh hoạt mã hóa** hay không
 - **Nguồn cung** có giới hạn không, đã lưu hành bao nhiêu %
 - Dự án **còn hoạt động** không (lần đẩy code gần nhất lên GitHub)

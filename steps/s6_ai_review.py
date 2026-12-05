@@ -74,7 +74,7 @@ def run(review_all=False):
     details = store.load("s3_details")
     github = store.load("s4_github", required=False) or {}
     scan = store.load("s5_scan")
-    wanted = {"signal_strong", "signal_weak"} | ({"live", "testnet", "roadmap"} if review_all else set())
+    wanted = {"signal_strong", "signal_weak"} | ({"live", "testnet", "roadmap", "research"} if review_all else set())
     targets = [cid for cid, s in scan.items() if s["pq_status"] in wanted]
     out = store.load("s6_ai", required=False) or {}
     for i, cid in enumerate(targets, 1):
