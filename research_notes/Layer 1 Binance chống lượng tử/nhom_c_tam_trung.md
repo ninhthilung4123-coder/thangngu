@@ -119,6 +119,66 @@ Các coin có trần cứng rõ ràng và lưu hành đã gần hết trần: QT
 - **IOST:** go-iost v4.0.0 ra giữa tháng 10/2026, là bản nâng cấp node bắt buộc — [Phemex](https://phemex.com/academy/what-is-iost)
 - Khác: ngày 20/11/2026 Binance gỡ cặp GAS/TRY. Đây chỉ là gỡ một cặp, **không phải** hủy niêm yết GAS — [CoinGabbar](https://www.coingabbar.com/en/binance-spot-trading-pairs-removal-november-20-2026)
 
+#### Tín hiệu còn sống và đánh giá của cộng đồng theo từng coin (mở rộng phạm vi theo yêu cầu người dùng)
+Chú thích: Sống = các tín hiệu hoạt động ngoài GitHub; Cảm nhận = đánh giá của giới phân tích, truyền thông và cộng đồng (tích cực / trái chiều / tiêu cực).
+
+**Bối cảnh chung:** Theo Electric Capital, số lập trình viên hoạt động hằng tháng trên toàn ngành giảm từ khoảng 31.000 (đỉnh năm 2022) xuống khoảng 23.600 (năm 2024) — [Electric Capital developer report 2024](https://www.developerreport.com/blog/newsletter-2024). Dữ liệu Artemis cho thấy số commit giảm khoảng 75% kể từ đầu 2025 — [Bitcoin.com News](https://news.bitcoin.com/blockchain-developer-commits-fall-75-since-2025-artemis-and-electric-capital-data-shows). Không tìm được số lập trình viên theo từng hệ sinh thái cho 13 coin này (xem Gaps).
+
+**ATOM:**
+- Sống: Cosmos Labs đăng cập nhật Hub hằng tuần và báo cáo quý (Q2/2026: "ba trụ cột, ba nhóm"). Thuê Gauntlet nghiên cứu tokenomics từ tháng 4/2026 — [Cosmos Quarterly #1](https://forum.cosmos.network/t/cosmos-quarterly-1-q2-26-three-pillars-three-teams/17200); [Hub Weekly Update #1](https://forum.cosmos.network/t/hub-weekly-update-1-may-14-2026/16960)
+- Cờ đỏ: dự án bỏ ngang kế hoạch EVM gốc cho Hub (Blockworks). Lộ trình của Hub kéo dài 2 năm vẫn chưa chốt; cập nhật ngày 2/7/2026 tự nhận chỉ là "khám phá giai đoạn đầu" — [Blockworks](https://blockworks.co/news/cosmos-hub-native-evm-pivot); [Hub Weekly Update #8](https://forum.cosmos.network/t/hub-weekly-update-8-july-2-2026/17115)
+- Cảm nhận: **trái chiều đến tiêu cực**. Bản thân Cosmos Labs thừa nhận "chưa giao tiếp đủ". Giới phân tích chưa thấy mối liên hệ rõ giữa Hub và giá trị ATOM. Nhiều dự án rời đi (ví dụ Noble chuyển sang L1 EVM độc lập) — [Cosmos forum: Chaos to Stability](https://forum.cosmos.network/t/from-chaos-to-stability-to-growth-the-plan-to-build-the-cosmos-hub-roadmap-in-public/16937); [BTC-Echo](https://www.btc-echo.de/news/wie-atom-um-seine-zukunft-kaempft-237448/)
+
+**FIL:**
+- Sống: Filecoin Onchain Cloud lên mainnet ngày 26/3/2026. Chiến lược 2026 chuyển trọng tâm từ mở rộng nguồn cung lưu trữ sang tăng giao dịch trả phí — [Filecoin blog: FOC live](https://filecoin.io/blog/filecoin-onchain-cloud-is-live-on-mainnet); [2026 Filecoin Network Strategy](https://filecoin.io/blog/the-2026-filecoin-network-strategy)
+- Cờ đỏ: nhu cầu trả phí còn rất nhỏ. Từ 9/2025 đến 8/2026, nhà cung cấp lưu trữ nhận khoảng 31,3 triệu USD phần thưởng block, trong khi warm storage của FOC chỉ thu khoảng 1.676 USD (số liệu Bitquery qua Coinpaprika, một nguồn) — [Coinpaprika](https://coinpaprika.com/education/filecoin-vs-arweave)
+- Cảm nhận: **trái chiều**. Điểm cộng: kỹ thuật đã giao hàng, áp lực bán từ vesting chấm dứt. Điểm trừ: kinh tế vẫn dựa vào trợ cấp — [Messari](https://messari.io/report/filecoin-solstice-and-the-shift-to-a-demand-driven-service-economy)
+
+**ETC:**
+- Sống: nâng cấp Olympia (ECIP-1111 đến 1114, gồm đốt phí kiểu EIP-1559 và quỹ ngân khố on-chain) đã kích hoạt trên testnet Mordor tháng 4/2026, mục tiêu lên mainnet cuối 2026. Tình trạng hiện tại chưa xác minh — [CMC community, Olympia April checkpoint](https://coinmarketcap.com/community/post/375062789); [ETC blog Olympia draft](https://ethereumclassic.org/blog/2025-07-04-olympia-upgrade-draft-review)
+- Cờ đỏ: cộng đồng chia rẽ về Olympia — [ETC community call](https://cc.ethereumclassic.org/calls/50)
+- Cảm nhận: **tiêu cực đến trái chiều**. BTC-Echo gọi ETC là "zombie trị giá hàng tỷ mà không ai dùng" — [BTC-Echo](https://www.btc-echo.de/news/der-milliarden-zombie-unter-den-kryptowaehrungen-ist-ethereum-classic-tot-235459/)
+
+**VET:**
+- Sống: lộ trình Renaissance được giao đều: Galactica, rồi Hayabusa (12/2025, DPoS), rồi Interstellar (VIP-255, bỏ phiếu 10–17/8/2026, hard fork dự kiến khoảng 16/9/2026 tại block khoảng 25,902,540, chưa xác nhận đã kích hoạt). Có "2026 Manifesto" — [VeChain: Interstellar sets course](https://vechain.org/vechain-renaissance-interstellar-sets-course); [VeChain 2026 manifesto](https://vechain.org/vechains-2026-manifesto); [CoinStats](https://coinstats.app/news/c34cd733b6684f06eff92c4ac12f46f72a87c9c68161622b325a33e8ec571c2c_VeChain-Interstellar-on-September-16-What-VET-Holders-Should-Check-Before-the-Hardfork)
+- Cảm nhận: **lạc quan có thận trọng**. Bình luận chủ yếu đến từ blog của sàn và trang trading, thiếu dữ liệu sử dụng độc lập — [Bitrue](https://www.bitrue.com/blog/vet-price-after-interstellar-upgrade); [CoinAlertNews](https://coinalertnews.com/news/2026/09/09/vechain-vet-interstellar-upgrade-rally)
+
+**EGLD:**
+- Sống: Supernova (block 600ms) được quản trị duyệt với 99,64% phiếu, dự kiến lên mainnet ngày 10/9/2026. Dữ liệu tự công bố: 9,12 triệu tài khoản, 569 triệu giao dịch — [CryptoSlate](https://cryptoslate.com/a-major-layer-1-chain-will-pause-new-transactions-for-24-minutes-to-unlock-a-10x-speed-boost/); [MultiversX Telegram](https://t.me/s/MultiversXAnn/2613)
+- Cờ đỏ: Foundation cắt giảm mạnh. Chi tiêu năm tài chính giảm từ 9,1 triệu USD (2024) xuống 7,7 triệu (2025), dự kiến 3,6 triệu (2026). Nhân sự giảm từ 125 (2024) xuống 85 (2025), dự kiến khoảng 50 (2026). Bitfinex hủy niêm yết (24/2/2026), KuCoin bỏ margin (6/3/2026). Dự án bỏ trần nguồn cung — [MultiversX State of the Foundation 2025](https://files.multiversx.com/MultiversX-State-of-the-Foundation-Report-2025.pdf); [CMC AI updates](https://coinmarketcap.com/cmc-ai/multiversx-egld/latest-updates)
+- Cảm nhận: **tiêu cực/trái chiều**. Trên diễn đàn Agora có bài "MultiversX Governance is a bad lie" phản đối việc nhóm lõi tự sửa MIP-18. Coinspeaker gọi việc bỏ trần là "Broken Promises" — [Agora](https://agora.multiversx.com/t/multiversx-governance-is-a-bad-lie/463); [Coinspeaker](https://www.coinspeaker.com/broken-promises-multiversx-proposes-removing-egld-supply-cap/)
+
+**XTZ:**
+- Sống: đều đặn ra nâng cấp giao thức (Ushuaia là lần thứ 21, ngày 30/6/2026), có testnet Tezos X (Tezlink Shadownet, 26/1/2026) và Quantumnet — [Messari Q1 2026 qua Crypto-Economy](https://crypto-economy.com/?p=313480)
+- Cờ đỏ: TVL của Etherlink lên đỉnh 83,3 triệu USD (2/11/2025) rồi rơi xuống 16,7 triệu (30/6/2026) khi hết thưởng. DeFi TVL của Tezos chỉ khoảng 18,3 triệu USD và phí chuỗi khoảng 84 USD/ngày (24/11/2026) — [CoinShares Tezos guide](https://etp.coinshares.com/insights/knowledge/tezos-guide/); [DefiLlama Tezos](https://defillama.com/chain/Tezos?currency=XTZ)
+- Cảm nhận: **trái chiều**. Được đánh giá cao về kỹ thuật và quản trị (đặc biệt là hậu lượng tử). Mức sử dụng thực tế thấp và phụ thuộc vào khuyến khích.
+
+**NEO:**
+- Sống: Neo N3 vẫn được cập nhật (block 3 giây và điều chỉnh GAS tháng 4/2026; hard fork "Gorgon" đang chuẩn bị) — [altFINS NEO](https://altfins.com/crypto-screener/neo-neo)
+- Cờ đỏ lớn: hai đồng sáng lập tranh chấp công khai từ cuối 2025. Erik Zhang cáo buộc Da Hongfei thiếu minh bạch tài chính Foundation; Da Hongfei phản bác rằng Zhang mới là người kiểm soát phần lớn quỹ và phiếu của consensus node. Hòa giải tại Hồng Kông ngày 26/1/2026 thất bại. Ngày 9/4/2026, Da Hongfei đề xuất tái cấu trúc Foundation. Da Hongfei rời mainnet từ 1/1/2026 để tập trung vào NeoX/SpoonOS — [Crypto Briefing](https://cryptobriefing.com/neo-founders-transparency-clash); [Invezz](https://invezz.com/news/2025/12/31/neo-co-founders-public-dispute-raises-alarm-over-governance-and-fund-control/); [Cointelegraph](https://cointelegraph.com/news/neo-founder-proposes-461m-overhaul-to-governance)
+- Cảm nhận: **tiêu cực**. Truyền thông gọi đây là "nội chiến của Ethereum Trung Quốc" — [Cointelegraph Asia Express](https://cointelegraph.com/magazine/civil-war-china-ethereum-bitcoin-etfs-2026-asia-express)
+
+**QTUM:**
+- Sống: hard fork v29.1 ngày 11/1/2026 (gộp Bitcoin Core 27.2–29 và Pectra, thêm precompile BLS12-381). Có blog "Development Updates for 2026". Bản 30.3 ra cuối tháng 10/2026 — [Qtum blog v29.1](https://qtum.org/blog/whats-included-in-the-qtum-v291-hard-fork); [Qtum Dev Updates 2026](https://qtum.org/blog/qtum-development-updates-for-2026)
+- Cảm nhận: **trung tính/ít được chú ý**. Không tìm thấy phân tích độc lập. Các dự án phụ (cầu USDC, dịch vụ AI tạo video) chỉ thấy trong tóm tắt AI của CMC — [CMC AI Qtum](https://coinmarketcap.com/cmc-ai/qtum/latest-updates)
+
+**ONT:**
+- Sống: MainNet v3.0.0 ngày 1/12/2025 (tokenomics ONG mới). Có lộ trình 2026 "Data sovereignty and human-centric AI" (11/3/2026) — [ont.io](https://ont.io/news/letter-from-the-founder-ontologys-mainnet-upgrade/); [Crypto Briefing](https://cryptobriefing.com/ontologys-2026-roadmap-targets-universal-data-sovereignty-and-human-centric-ai/)
+- Cảm nhận: **không tìm thấy dữ liệu đáng tin** (xem Gaps).
+
+**ZIL:**
+- Sống: Zilliqa 2.0 (EVM) đã ra; mạng cũ ngừng hoạt động và chuyển 1:1 sang Zilliqa EVM — [crypto.news](https://crypto.news/zilliqa-transitions-to-2-0-with-full-evm-support-and-protocol-overhaul/)
+- Cờ đỏ: lỗi ứng dụng Ledger tồn tại từ 2019 đến 2026, sự cố X-Bridge, Monitoring Tag (20/11/2026) (nguồn ở trên).
+- Cảm nhận: **tiêu cực** (suy ra từ Monitoring Tag và các sự cố). Hết quota tìm kiếm nên không tìm thêm được nguồn phân tích.
+
+**ONE:** đã chết về thực chất. L1 bị đề xuất đóng (6/9/2026) sau vụ khai thác lỗi, có Monitoring Tag. Cảm nhận: **rất tiêu cực** (nguồn ở trên).
+
+**ICX:** đóng mạng ngày 31/12/2026, đã bị Binance hủy niêm yết, sàn won cuối cùng (Upbit) đóng ngày 19/10/2026 — [CryptoTicker](https://cryptoticker.io/en/icx-upbit-last-won-market-trading-close-exit/). Cảm nhận: **rất tiêu cực**.
+
+**IOST:**
+- Sống: go-iost v4.0.0 (10/2026) và v4.10.0 (3/11/2026). Đổi thương hiệu sang RWA được duyệt qua đề xuất cộng đồng Q1/2025. Chuyển thành L2 trên BNB Chain (OP Stack); trên L2 này BNB là token trả gas, không phải IOST — [BNB Chain L2 list](https://bnbchain.org/id-ID/layer-2); [Blockmedia](https://www.blockmedia.co.kr/archives/983911); [securities.io](https://www.securities.io/tl/investing-in-iost/)
+- Cảm nhận: **tiêu cực/hoài nghi**. Cộng đồng nghi ngờ việc xoay sang AI/L2 chỉ để đu theo trào lưu. Lời hứa "100.000+ TPS" chưa bao giờ đạt được. Giá thường bơm ngắn rồi xả (nguồn review chất lượng thấp) — [coinclear](https://coinclear.pages.dev/layer1/iost)
+
 ### Inferences
 - Tiêu chí 3 (commit trong 90 ngày): đạt gồm ATOM, FIL, ETC, VET, EGLD, XTZ, NEO (nhánh master-n3), QTUM, ONT, ZIL, IOST. Không đạt: ONE (3/9/2026, hụt khoảng 3 ngày) và ICX (không truy cập được kho; dự án đang đóng).
 - Hoạt động của ETC (core-geth) và ZIL (zq2) gần đây phần lớn là việc vặt như bảo trì, infra, tài liệu. Có commit, nhưng phát triển giao thức không sôi động.
@@ -130,3 +190,6 @@ Các coin có trần cứng rõ ràng và lưu hành đã gần hết trần: QT
 - Chưa rõ Harmony đã thật sự dừng mainnet và phát hành ERC-20 hay chưa; không có nguồn nào sau tháng 9/2026.
 - Không biết kho goloop của ICON bị đổi tên, chuyển sang chế độ riêng tư hay bị xóa.
 - Không xác nhận được Supernova của MultiversX đã kích hoạt thành công ngày 10/9/2026; các nguồn tìm được đều viết trước sự kiện.
+- Không có số lập trình viên theo từng hệ sinh thái (Electric Capital 2025/2026) cho 13 coin này. Cần xem developerreport.com.
+- **Đã hết quota tìm kiếm web của lượt này** (giới hạn chung 200 lượt), nên không tìm thêm được về cảm nhận cộng đồng cho ZIL, ONT, QTUM, cũng như số liệu địa chỉ hoạt động/giao dịch của phần lớn các coin. Muốn bổ sung thì phải chạy một lượt nghiên cứu mới.
+- Chưa xác nhận được Interstellar (VET) và Olympia (ETC) đã lên mainnet hay chưa.

@@ -178,13 +178,83 @@ All 13 pass the 90-day activity test. Every main repo has commits in Nov–Dec 2
 | BCH | bitcoin-cash-node (GitLab, master) | 2026-12-02 | Merge branch 'fix_psbt_segv' — [GitLab](https://gitlab.com/bitcoin-cash-node/bitcoin-cash-node/-/commits/master) |
 | DOGE | dogecoin/dogecoin (master) | 2026-11-30 | Merge PR #4097 / #4102 / #4101 — [GitHub](https://github.com/dogecoin/dogecoin/commits/master) |
 
+#### 3b. Wider liveness signals + community sentiment, 2025–2026 (scope update from user)
+
+Sentiment labels: **positive / mixed / negative**, each with 1–2 cited reasons. Developer-count data: Electric Capital's annual reports ran 2018–2024 and the data now lives in its Open Dev Data dashboard. — [developerreport.com](https://developerreport.com/about). A secondary page citing a "2025 Electric Capital report" gives Ethereum 31,869, Solana 17,708 and Bitcoin 11,036 developers. I could not verify these against Electric Capital. — [CoinLaw](https://coinlaw.io/blockchain-developer-activity-statistics/). Electric Capital's 2024 report found total devs −7% YoY but experienced devs +27%, and Solana #1 for new developers. — [Blockworks](https://blockworks.co/news/electric-capital-report-solana-developers); [The Block](https://www.theblock.co/amp/post/330627/electric-capital-report-shows-solana-as-the-top-ecosystem-for-new-developers-in-2024)
+
+**BTC: alive; sentiment mixed (internal governance tension)**
+- Bitcoin Core v30 (Oct 2025) raised the default OP_RETURN relay limit from 80 B to 100,000 B. Node runners moved to Bitcoin Knots (42-B cap) in large numbers, and Nick Szabo advised not upgrading. — [Cointelegraph](https://cointelegraph.com/news/bitcoin-core-v30-controversial-op-return-function-now-live); [Bitcoin Magazine](https://bitcoinmagazine.com/technical/bitcoin-core-or-bitcoin-knots-what-the-op_return-debate-is-actually-about); [CryptoSlate](https://cryptoslate.com/bitcoins-cold-war-nearly-3000-nodes-at-risk-as-policy-tensions-escalate-ahead-of-core-v30/)
+- BIP-444 (late Oct 2025, "dathonohm") proposed temporarily restricting arbitrary data; I found no 2026 status. — [Forklog](https://forklog.com/en/how-likely-is-a-new-bitcoin-hard-fork/)
+- Quantum governance controversy: BIP-361 freeze proposal (see §1/§5).
+- Gap: no 2026 data on Core-vs-Knots node share or Core v31 (search budget exhausted).
+
+**ETH: alive, delivering upgrades; sentiment mixed (developer and fee-burn concerns)**
+- Fusaka went live on mainnet on 3 Dec 2025. Glamsterdam is listed for Q4 2026 with no confirmed date; it passed Sepolia on 6 Oct 2026, but the Hoodi fork (planned 26–27 Oct) was postponed to investigate a contract interaction. The next fork, Hegotá, is expected ~Q2 2027. — [institutions.ethereum.org](https://institutions.ethereum.org/library/fusaka-upgrade-overview); [ethereum.org Glamsterdam](https://ethereum.org/roadmap/glamsterdam/); [Decrypt](https://decrypt.co/362597/whats-on-ethereum-roadmap-glamsterdam-hegota-beyond?amp=1)
+- Artemis (Mar 2026): weekly active ETH developers fell 34% over 3 months to 2,811. This is a different metric from Electric Capital's. — [BlockEden summary](https://blockeden.xyz/es/blog/2026/03/17/crypto-developer-activity-drops-ai-reshapes-web3-productivity/)
+- The "ultrasound money" narrative is weakened because burns cover only ~2% of 2026 issuance. — [CryptoSlate](https://cryptoslate.com/eth-fee-burns-cover-just-2-of-new-coins-printed-in-2026/); [crypto.news](https://crypto.news/ethereum-ultrasound-money-l2-burn-broken/)
+
+**BNB: alive, high usage; sentiment mixed-positive (performance) with centralisation caveat**
+- The Fermi hard fork activated on 14 Jan 2026 (block 75,140,593), cutting block time from 0.75 s to 0.45 s. — [BNB Chain blog](https://www.bnbchain.org/en/blog/fermi-hard-fork-accelerates-bsc-to-0-45-second-block-times); [Cointelegraph](https://cointelegraph.com/news/bnb-chain-fermi-upgrade-faster-block-times-finality)
+- 2025 transactions were ~3.89B–4.15B (sources differ). Daily active users peaked at 4.8M in Dec 2025, and AMBCrypto said on-chain activity returned to 2021 levels around Fermi. — [Whale Alert](https://whale-alert.io/stories/9a74228ce22a/BNB-Chain-2025-Hard-forks-and-Parallel-Execution-cut-block-time-to-075s-fees-down-98-throughput-15Mday-BNB-hits-1370-ATH); [AMBCrypto](https://ambcrypto.com/bnb-chains-fermi-hard-fork-goes-live-as-on-chain-activity-returns-to-2021-levels/)
+- Gap: no independent 2026 sentiment piece retrieved. The close tie to Binance (exchange) is a commonly cited structural concern, but I have no cited 2026 source for it here.
+
+**SOL: alive, shipping major upgrades; sentiment positive on tech, contentious on tokenomics**
+- **Alpenglow** consensus (Votor phase, ~150 ms finality) went live on mainnet on 21 Oct 2026, described as the most ambitious upgrade since Ethereum's Merge; the Rotor phase is pending. — [Cointelegraph](https://cointelegraph.com/news/solanas-alpenglow-launches-mainnet-99-faster-finality); [Decrypt](https://decrypt.co/381484/1?amp=1)
+- Firedancer status is unclear. As of May 2026 it processed live mainnet traffic but did not yet serve consensus votes; native TVL hit an ATH around May 2026. — [DEXTools news](https://www.dextools.io/news/solana-alpenglow-firedancer-jito-tvl-recovery-may-2026-news)
+- Controversies: the disinflation vote passed by a hair (§2), and the Winternitz library bug (§1/§5).
+
+**XRP: alive, amendments shipping; sentiment mixed (institutional adoption vs weak price)**
+- The XLS-66 Lending Protocol went to validator vote at end of Sep 2026 and needs 3 amendments. RLUSD supply on XRPL rose 49.7% QoQ to $1.01B in Q3 2026. Global XRP ETP AUM rose from $2.01B to $3.32B, with +39.6% QoQ net inflows ($355.3M). — [Blockworks State of XRP Q3 2026](https://blockworks.com/api/investor-report/state-of-xrp-q3-2026/pdf)
+- Price was ~$0.97 on 15 Nov 2026 (−16.5% over 7 days), with US spot-fund withdrawals in November. Analysts are divided, citing weak retail participation and competition from Solana. — [CoinMarketCap AI updates](https://coinmarketcap.com/cmc-ai/xrp/latest-updates)
+
+**ADA: alive but governance-strained; sentiment negative-to-mixed**
+- DReps repeatedly rejected IOG/Emurgo treasury requests in 2026, including IOG's ~32.9M ADA "Cardano Vision 2026" package (which funds Leios and PQ research) and Emurgo's 14.07M ADA events request. Hoskinson warned the network "could lose its scientists". — [CryptoSlate](https://cryptoslate.com/cardano-founder-warns-network-could-lose-its-scientists-in-input-outputs-46-8m-funding-vote-fails/); [crypto.news](https://crypto.news/the-civil-war-inside-cardano-hoskinson-vs-the-foundation/)
+- 18 Sep 2026: Hoskinson said IOG will pick "the best chain for each product" rather than Cardano-first, a notable **red flag** for ecosystem commitment. He also floated splitting the chain. — [CryptoSlate](https://cryptoslate.com/cardano-founder-floats-splitting-his-own-blockchain-after-warning-more-apps-will-die/)
+- Leios scaling: testnet reportedly from 23 Jun 2026, mainnet targeted end-2026. Delivery is unconfirmed, and critics question the scaling plan. — [Bitcoinist](https://bitcoinist.com/cardano-scaling-criticism-hoskinson-defends-leios/); [Börse Express](https://www.boerse-express.com/news/articles/cardano-277-millionen-dollar-fuer-leios-919113)
+
+**TRX: alive, dominant stablecoin rail; sentiment mixed (usage strong, founder/compliance concerns)**
+- USDT on TRON passed $90B (Jul 2026), with ~$6T of USDT transfers YTD 2026 (~$25B/day per Token Terminal via CryptoSlate). Protocol fees were $89M in Q2 2026 and $82.7M in Q3 2026. — [The Block (sponsored)](https://theblock.co/post/407792/usdt-on-tron-exceeds-90-billion-as-tron-leads-usdt-transfer-volume-with-4-2-trillion-ytd); [CryptoSlate](https://cryptoslate.com/why-trons-30-trillion-lifetime-volume-could-become-a-trap/?rand=24433); [CoinDesk Research Q3 2026](https://www.coindesk.com/research/tron-network-q3-2026)
+- SEC claims against Justin Sun/TRON Foundation dismissed (2026), with a $10M civil penalty paid by Rainberry. A dispute with World Liberty over ~2.9B frozen WLFI tokens is ongoing. TRON is noted as a leading route for illicit flows. — [Nansen Q1 2026](https://nansen.ai/post/tron-q1-2026-report); [Nansen Q2 2026](https://nansen.ai/post/tron-q2-2026-report); [CryptoSlate](https://cryptoslate.com/why-trons-30-trillion-lifetime-volume-could-become-a-trap/?rand=24433)
+- Roadmap slippage: the PQ mainnet promised for Q3 2026 has not shipped (§1).
+
+**TON: alive, restructured; sentiment positive short-term (Telegram takeover), centralisation concern**
+- 4 May 2026: Durov announced Telegram would take over the TON Foundation's main responsibilities and become the largest validator. TON rose ~36% that day and fees were slashed. — [CoinDesk](https://www.coindesk.com/tech/2026/05/05/ton-jumps-36-as-messaging-giant-telegram-to-take-control-of-network-push); [Cointelegraph](https://cointelegraph.com/news/telegram-to-become-tons-largest-validator-durov-says); [crypto.news](https://crypto.news/telegram-takes-back-ton-inside-the-2026-takeover/)
+- Catchain 2.0 consensus (sub-second finality) was put to a validator vote in Apr 2026. — [DEV retrospective](https://dev.to/ton-adoption/ton-key-events-2025-2026-an-ecosystem-retrospective-o5o)
+- The main community channel is now t.me/gram, consistent with a "Gram" rebrand. — [t.me/s/gram](https://t.me/s/gram). Gap: no independent 2026 on-chain user/TVL data found.
+
+**AVAX: alive, usage growing; sentiment mixed (activity up, price lagging)**
+- Q2 2026: 235.6M transactions (quarterly ATH, 7th consecutive quarter of growth). Q3 2026 C-Chain: 191.9M (−19% QoQ). Daily active addresses hit an ATH of 1,379,136 on 13 Jan 2026. — [Nansen Q2 2026](https://nansen.ai/post/avalanche-q2-2026-report); [Blockworks State of Avalanche Q3 2026](https://blockworks.com/api/investor-report/state-of-avalanche-q3-2026/pdf); [KuCoin flash](https://www.kucoin.com/news/flash/avalanche-c-chain-daily-active-addresses-surpass-1-37-million-reaching-all-time-high)
+- Usage has not translated to price; ~70% of activity is small USDC payments. — [AMBCrypto](https://ambcrypto.com/avalanche-transactions-hit-a-2026-high-of-3-5-mln-can-avax-reach-10-again/)
+- The CEO publicly deprioritises quantum (§1).
+
+**DOT: alive (heavy dev), adoption weak; sentiment negative-to-mixed**
+- A forum post claims monthly active users are down ~84% since Jan 2024, Asset Hub has had little traction, and several projects have left. This is a community member's view, not a dataset. A counterpoint says 450–500 monthly active devs and ~6th in core developers. — [Polkadot forum](https://forum.polkadot.network/t/what-is-the-status-of-jam-development/17368); [MEXC "Is Polkadot dead?"](https://www.mexc.com/learn/article/is-polkadot-dead-a-2026-data-driven-look-at-dots-ecosystem-investment-value/1)
+- JAM was not live on mainnet as of mid-2026, with a production roadmap published ~Sep 2026. Tokenomics overhaul (2.1B cap, Mar 2026) delivered. — [Blockonomi](https://blockonomi.com/polkadots-biggest-upgrade-since-launch-is-no-longer-theoretical/); [Parity](https://parity.io/blog/refining-polkadots-economic-architecture-issuance-DOT-DAP-and-network-adjustments)
+
+**LTC: alive but low-cadence; sentiment negative-to-mixed ("relevance" question)**
+- **Red flag:** an MWEB exploit created an invalid peg-out of >85,000 LTC. The Litecoin Foundation released fixes on 7 May 2026. — [Tapbit](https://www.tapbit.com/en/learn/article/is-litecoin-worth-watching-2026-etf-mweb-halving-20260817)
+- The spot Litecoin ETF saw near-zero inflows (~$5.85–7.4M AUM by mid-2026). The LitVM L2 testnet launched Q1 2026, and developer adoption is the key unknown. — [Yahoo Finance](https://finance.yahoo.com/news/litecoin-etf-sees-zero-inflows-123237427.html); [Gate.com](https://www.gate.com/en-eu/blog/54/litecoin-deep-dive-litvm-launch-mweb-upgrade-and-etf-developments-in-ecosystem-repositioning); [BeInCrypto](https://beincrypto.com/canary-litecoin-etf-zero-inflows-stalls)
+- Marketing vs substance: the "MWEB is quantum resistant" claim was walked back (§1).
+
+**BCH: alive, shipping on schedule; sentiment mixed-positive within niche**
+- The **Layla** upgrade activated on 15 May 2026, bringing a Turing-complete CashVM (bounded loops, functions, bitwise ops) and enabling Quantumroot vaults. CHIP-2026-06 is next (§1). — [The Quantum Insider](https://thequantuminsider.com/2026/05/26/bitcoin-quantumroot-vaults-go-live-on-cashvm-upgrade-unlocks-turing-complete-defi-on-l1-with-cashtokens/); [BCR lock-in thread](https://bitcoincashresearch.org/t/2026-layla-upgrade-lock-in-chip-endorsements-thread/1672/14); [Coindar](https://coindar.org/en/event/bitcoin-cash-bch-layla-upgrade-138774)
+- Annual upgrades keep shipping on the 15 May cadence, a positive delivery signal. Gap: no independent 2026 usage metrics or developer counts found. Some coverage is paid PR.
+
+**DOGE: alive (client maintained); sentiment mixed (institutionalisation vs meme status)**
+- The 21Shares Dogecoin ETF (TDOG) launched on Nasdaq on 22 Jan 2026. Wall Street appetite was "muted". — [Yahoo Finance](https://finance.yahoo.com/news/dogecoin-foundation-backed-21shares-doge-143102878.html); [The Block](https://www.theblock.co/amp/post/386770/dogecoin-another-etf-wall-street-memecoin-appetite-remains-muted)
+- House of Doge (the Foundation's corporate arm) listed on Nasdaq as HODO via the Brag House merger. The Foundation then ended its exclusive trademark licence with House of Doge, effective 19 Oct 2026 (per 8-K, via an aggregator). This is a **red flag** for corporate roadmap continuity. — [Barchart](https://www.barchart.com/story/news/3161926/house-of-doge-issues-mid-2026-shareholder-letter-highlighting-achievements-after-merger-and-becoming-a-nasdaq-listed-platform); [CoinStats](https://coinstats.app/news/258251c1b33224e36ae44ce2b0f0250c787bca150df8920891ef1196b87dfef0_What-Happens-to-Dogecoin-ETF-After-House-of-Doge-Deal-Ends/)
+- Protocol-level upgrades (Trailmap, DogeOS) are mostly discussion, not shipped. — [Plisio](https://plisio.net/crypto/dogecoin-upgrade)
+
 ### Inferences
 - Activity is not a differentiator in this group. If ranking needs nuance, Litecoin's main repo shows a low cadence (only a few commits between Sep and Nov 2026), unlike the daily merges at BTC, ETH, XRP and DOT.
+- On wider "alive + delivering" signals: SOL (Alpenglow), BNB (Fermi), ETH (Fusaka; Glamsterdam slipping), BCH (Layla on schedule), TON (Catchain 2.0) and XRP (amendments) show 2025–26 delivery. ADA (treasury fights, IOG multi-chain pivot), DOT (adoption decline claims, JAM not live), LTC (MWEB exploit, weak ETF) and DOGE (Foundation/House of Doge split) carry the most red flags.
+- Community sentiment is weakest for ADA, DOT and LTC, and strongest on tech for SOL. BTC sentiment is structurally strong as an asset, but developer politics (OP_RETURN, BIP-361) are polarised.
 - Pipeline note: GitHub search API limits apply to `s4`. GitHub web commit pages were fetchable through WebFetch here, but raw curl to github.com was refused by the session proxy (403 "GitHub access to this repository is not enabled").
 
 ### Gaps
 - Only one repo per coin was checked (e.g. not Firedancer, Lighthouse/Prysm, ton-blockchain monorepos besides `ton`).
 - Commit dates come from WebFetch summaries of the commit pages. I did not verify timezone-level precision.
+- The session's WebSearch budget ran out partway through the sentiment pass. Not retrieved: verified Electric Capital 2025/2026 per-chain developer trends; Bitcoin Core v31 and Knots node share in 2026; JAM mainnet status after Sep 2026; Leios delivery; independent 2026 sentiment for BNB and BCH; TON on-chain metrics.
 
 ## 4. Binance spot listing status
 

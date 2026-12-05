@@ -290,3 +290,89 @@ Không tìm thấy thông báo hủy niêm yết hay gắn Monitoring Tag nào t
 ### Gaps
 - Chưa xác minh được trạng thái TRADING trên Binance spot qua API. Pipeline `s1` khi chạy thật sẽ xác nhận.
 - Không tìm thấy thông báo Binance nào tháng 11–12/2026 cho các coin này. Không thể loại trừ thông báo rất mới.
+
+---
+
+## Câu hỏi 5 (bổ sung phạm vi): Dự án còn "sống" thật không và cộng đồng đánh giá thế nào (2025–2026)
+
+**Giới hạn quan trọng:** yêu cầu mở rộng phạm vi đến khi **ngân sách tìm kiếm web của lượt này đã hết** (giới hạn 200 lượt WebSearch dùng chung cho các agent). DefiLlama (api.llama.fi) và Electric Capital (developerreport.com) cũng bị chặn mạng. Vì vậy mục này **chỉ dựa trên các nguồn đã thu thập ở trên**. Hoàn toàn thiếu số dev từ Electric Capital, TVL, địa chỉ hoạt động và quy mô cộng đồng (xem Gaps). Cần một lượt nghiên cứu tiếp theo cho phần cảm nhận cộng đồng.
+
+### Takeaway
+Theo tín hiệu giao hàng, cả 12 dự án đều còn hoạt động: mỗi dự án có ít nhất một nâng cấp mạng chính hoặc một quyết định quản trị lớn trong 2025–2026, và có commit trong tuần này.
+
+Các điểm gây tranh cãi có nguồn:
+- NEAR: đội lõi áp thay đổi lạm phát dù phiếu không đạt.
+- ICP: Mission 70 bị nghi ngờ về lượng đốt thực tế.
+- Zcash: lỗi pool Orchard dẫn tới Ironwood.
+- HBAR: dự báo phát hành kho bạc nhiều lần sai.
+- IOTA và SEI: bị chỉ trích lạm phát không có lực đốt bù.
+- TIA: giá giảm hơn 90% từ đỉnh.
+
+Chưa đủ dữ liệu để chấm điểm cảm nhận cộng đồng một cách định lượng.
+
+### Cited Findings (tín hiệu hoạt động và tranh cãi, mỗi coin 2–4 ý)
+
+**NEAR**
+- Giao hàng: bản 2.13 (chữ ký PQ) lên mạng chính 20/7/2026 — [Crypto Briefing](https://cryptobriefing.com/near-protocol-post-quantum-key-support/). HSP-029 được House of Stake phê chuẩn ngày 16/11/2026 — [Coinranking](https://coinranking.com/news/near-ratifies-hsp-029-inflation-cut-lowering-maximum-issuance-1-6). Cho thấy quản trị đang vận hành.
+- Tranh cãi: năm 2025, phiếu giảm lạm phát chỉ đạt 45%, dưới ngưỡng 66,67%, nhưng đội lõi vẫn đưa vào bản nâng cấp. Một số validator chỉ trích công khai — [The Defiant](https://thedefiant.io/news/blockchains/near-protocol-halving-upgrade-community-vote); [Blockworks](https://blockworks.co/news/near-inflation-reduction-vote)
+- Cảm nhận: báo chí tích cực về PQ ("first major blockchain with post-quantum key support"); quản trị gây tranh cãi → **trung tính đến tích cực**.
+
+**CKB (Nervos)**
+- Giao hàng: lock script SPHINCS+ và ví Quantum Purse (2/2026). Dự án do quỹ Spark của CKB Eco Fund tài trợ, nghĩa là quỹ hệ sinh thái vẫn chi tiền — [Chainwire](https://chainwire.org/2026/02/02/nervos-ckb-adapts-with-post-quantum-protection-via-sphincs/); [talk.nervos.org](https://talk.nervos.org/t/ckb-eco-fund-spark-program-spotlight-tea-and-his-quantum-purse/8910)
+- Hạn chế: tính năng PQ phụ thuộc vào một nhà phát triển cộng đồng ("use at your own risk"); chưa có sàn hay đơn vị lưu ký lớn hỗ trợ — [qrindex](https://qrindex.pages.dev/projects/nervos-network/)
+- Repo `nervosnetwork/ckb` có commit thưa hơn các dự án khác (3/12 và 24/11) — [GitHub](https://github.com/nervosnetwork/ckb/commits/develop)
+
+**ALGO**
+- Giao hàng đúng hẹn: lộ trình 6/2026 hứa tài khoản Falcon trong Q3/2026, và v5.0.0 ra ngày 16/8/2026 — [algorand.co](https://algorand.co/blog/algorand-v5.0.0-is-here.-heres-what-it-means-for-you)
+- Cảm nhận báo chí tích cực về PQ, ví dụ DailyCoin: "Sei Has a Quantum Resistance Draft. Algorand's Got Receipts" — [DailyCoin](https://dailycoin.com/sei-has-a-quantum-resistance-draft-algorands-got-receipts/); [IBTimes](https://www.ibtimes.com/algorand-wants-quantum-proof-2027-three-years-before-nsa-3804327) → **tích cực về công nghệ**.
+
+**SUI**
+- Hoạt động: nhiều công bố lớn (PQ 8/2026). Repo rất sôi động (chuỗi PR "freeze-seize" ngày 4/12/2026) — [GitHub](https://github.com/MystenLabs/sui/commits/main)
+- Rủi ro: còn khoảng 60% nguồn cung bị khóa, mở dần đến 2030 — [DEV](https://dev.to/mrnasdog/sui-sui-no-inflation-but-60-of-supply-still-unvesting-2fmi)
+- Lưu ý: tính năng "freeze/seize" trong commit cho thấy có cơ chế đóng băng hoặc thu giữ tài sản. Có thể gây tranh cãi về phi tập trung, nhưng **chưa có nguồn phân tích**, chỉ thấy tên commit.
+
+**APT**
+- Quản trị mạnh: đề xuất #183 (trần 2,1 tỷ) thông qua gần như tuyệt đối 4/2026; AIP-137 được chấp nhận — [KuCoin](https://www.kucoin.com/news/flash/aptos-implements-2-1b-apt-hard-cap-cuts-staking-rewards-and-increases-gas-fees); [Crypto Briefing](https://cryptobriefing.com/aptos-aip-137-post-quantum-signatures/)
+- Cảm nhận: thay đổi kinh tế được báo chí coi là "deflationary push". Staking giảm còn 2,6% và được bàn luận theo hai chiều: tiêu cực ngắn hạn, tích cực dài hạn — [KuCoin blog](https://www.kucoin.com/blog/aptos-staking-yield-drops) → **trung tính đến tích cực**.
+
+**HBAR**
+- Hoạt động: mã node chuyển sang Hiero (Linux Foundation) và commit hằng ngày — [GitHub](https://github.com/hiero-ledger/hiero-consensus-node/commits/main). Có lộ trình PQ 4/2026 — [hedera.com](https://hedera.com/blog/post-quantum-cryptography-and-blockchain/)
+- Điểm trừ: dự báo phát hành kho bạc nhiều lần sai lệch (Q2 dự báo 4 tỷ, thực tế 186 triệu), gây lo ngại về nguồn cung — [DailyCoin](https://dailycoin.com/268-million-hbar-release-raises-fresh-supply-questions/)
+
+**ZEC**
+- Giao hàng dày: Ironwood (28/7/2026), NU7 (6/11/2026), Zebra 7.0, NU8 đã vào mã — [The Block](https://theblock.co/news/defi/2026-11-06-zcashs-nu7-goes-live-435807); [GitHub zebra](https://github.com/ZcashFoundation/zebra/commits/main)
+- Cờ đỏ đã xử lý: lỗ hổng pool Orchard (lo ngại làm giả tiền) dẫn tới Ironwood — [The Block](https://www.theblock.co/news/ecosystems/2026-07-28-zcash-ironwood-upgrade-launching-new-shielded-pool-after-orchard-vulnerability-409934). Binance đã gỡ Monitoring Tag 7/2025 — [Coinedition](https://coinedition.com/binance-removes-monitoring-seed-tags-zec-altcoins/)
+- Cảm nhận: báo chí theo sát; câu chuyện "quantum-proof by 2027" được chú ý — [CoinDesk](https://www.coindesk.com/tech/2026/05/08/zcash-to-roll-out-quantum-recoverable-wallets-within-a-month-go-quantum-proof-by-2027). Vẫn chịu rủi ro pháp lý của coin riêng tư.
+
+**XLM**
+- Giao hàng: Protocol 30 "Bell" theo lịch (testnet 3/11, mạng chính 23/11/2026); kế hoạch PQ ra 6/2026 — [crypto.news](https://crypto.news/stellar-protocol-30-bell-upgrade-goes-live-on-testnet-ahead-of-mainnet-vote/)
+- Quỹ (SDF) còn hoạt động và đang phân phối token: lưu hành tăng 3,1% trong Q3/2026. Có báo cáo cho holder theo quý — [Blockworks Q3/2026](https://blockworks.com/api/investor-report/stellar-token-holder-report-q3-2026/pdf)
+
+**IOTA**
+- Hoạt động: Rebased lên mạng chính 2025. Repo `iotaledger/iota` có commit hằng ngày — [blog.iota.org](https://blog.iota.org/iota-2025-review/); [GitHub](https://github.com/iotaledger/iota/commits/develop)
+- Điểm trừ: phân tích độc lập (6/2026) cho rằng lạm phát lấn át, lượng đốt gần như bằng 0 do ít giao dịch. Đây là chỉ báo gián tiếp cho thấy mức sử dụng thấp — [DEV](https://dev.to/mrnasdog/iota-inflation-analysis-june-2026-supply-growing-with-nothing-to-take-it-back-3mhl). Không có lộ trình PQ cho sổ cái, dù IOTA từng nổi tiếng về chữ ký hàm băm.
+
+**ICP**
+- Hoạt động: DFINITY vẫn vận hành; Mission 70 thông qua 2026; repo `dfinity/ic` commit hằng ngày — [forum.dfinity.org](https://forum.dfinity.org/t/mission-70-is-now-here/62587); [GitHub](https://github.com/dfinity/ic/commits/master)
+- Tranh cãi: phân tích phản biện cho thấy trong 12 tháng đến 10/2026, lượng đốt dưới 0,7 triệu ICP so với khoảng 19,4 triệu in mới. Mission 70 cũng đề xuất tăng chi phí tính toán 5 lần — [forum.dfinity.org](https://forum.dfinity.org/t/icp-s-mission-70-a-candid-and-detailed-analysis/65400); [Gate](https://www.gate.com/news/detail/18645731) → **cảm nhận lẫn lộn**.
+
+**SEI**
+- Hoạt động: đang xây Giga/Autobahn (commit "Autobahn BlockDB" ngày 4/12/2026) — [GitHub](https://github.com/sei-protocol/sei-chain/commits/main)
+- Điểm trừ: PQ mới là bản nháp; báo chí so sánh bất lợi với Algorand — [DailyCoin](https://dailycoin.com/sei-has-a-quantum-resistance-draft-algorands-got-receipts/). Phân tích độc lập (7/2026) nói nguồn cung "growing on every front, nothing takes it back" — [DEV](https://dev.to/mrnasdog/sei-inflation-analysis-july-2026-supply-growing-on-every-front-nothing-takes-it-back-4f19)
+
+**TIA**
+- Hoạt động: nâng cấp v6 (CIP-41) 11/2025; module mới `x/fibre`, có commit 3/12/2026 — [CIP-41](https://cips.celestia.org/cip-041.html); [GitHub](https://github.com/celestiaorg/celestia-app/commits/main)
+- Cảm nhận tiêu cực về giá: The Block đưa tin token giảm hơn 90% từ đỉnh; đồng sáng lập nhấn mạnh quỹ 100 triệu USD và đủ tiền hoạt động 6 năm — [The Block](https://www.theblock.co/amp/post/359387/celestia-co-founder-cites-100-million-war-chest-and-six-year-runway-to-play-the-long-game-as-native-token-drops-over-90-from-peak). Cộng đồng đang tranh luận lại mô hình kinh tế (Proof of Governance, Blob Economy) — [Cryptopolitan](https://www.cryptopolitan.com/celestias-tia-rebounds-blob-economy-plan/)
+
+### Inferences
+- Theo "giao hàng đúng lộ trình 2026":
+  - Mạnh nhất: ALGO (Falcon đúng Q3), ZEC (Ironwood + NU7), XLM (Protocol 30 đúng lịch), NEAR (PQ + HSP-029).
+  - Đang chờ: SUI, APT, HBAR, SEI (hứa hẹn chưa giao).
+- Cờ đỏ về kinh tế và quản trị có nguồn: ICP (mục tiêu đốt chưa đạt), IOTA/SEI (lạm phát không bù), TIA (giá giảm mạnh, mô hình kinh tế đang xem lại), NEAR (quản trị bị bỏ qua 2025), HBAR (dự báo kho bạc sai).
+- Không thấy bằng chứng về đội ngũ rời đi hay lộ trình bị bỏ dở cho coin nào. Lưu ý: đây có thể là do **chưa tìm**, không phải là đã xác nhận không có.
+
+### Gaps
+- **Thiếu hoàn toàn** số dev của Electric Capital, TVL, địa chỉ hoạt động, số giao dịch và quy mô cộng đồng (Twitter/Discord) của cả 12 coin. Lý do: hết ngân sách tìm kiếm và developerreport.com, api.llama.fi bị chặn. Cần lượt nghiên cứu tiếp theo.
+- Chưa tìm riêng tin đội ngũ rời đi hay sa thải ở các quỹ (IOTA Foundation, DFINITY, Celestia Labs, Sei Labs, Nervos).
+- Chưa có nguồn phân tích về tính năng freeze/seize của Sui.
+- Đánh giá "tích cực / lẫn lộn / tiêu cực" ở trên chỉ dựa trên 1–2 bài báo mỗi coin, chưa phải khảo sát cảm nhận có hệ thống.
