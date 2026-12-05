@@ -188,3 +188,85 @@ Không coin nào đạt cả 3 tiêu chí một cách chặt chẽ.
 - Không xác minh trực tiếp được trạng thái niêm yết qua `exchangeInfo` (api.binance.com bị chặn trong phiên này). Cần chạy `python run.py` (bước s1) để xác nhận.
 - Không chắc danh sách Monitoring Tag sau 2026-07-24 đầy đủ. Một bài của Binance ghi ngày "04-09-2026" (có thể là 4/9 hoặc 9/4) với AVA, GNS, SCR, TOWNS, không liên quan tới nhóm này.
 - Chưa thấy thông tin Binance về KAVA.
+
+## Câu hỏi 5 (mở rộng tiêu chí 3 theo yêu cầu người dùng): Dự án còn "sống" thật không và cộng đồng đánh giá thế nào (2025–2026)
+
+### Takeaway
+Còn sống rõ (ra bản nâng cấp mainnet năm 2025–2026 kèm dữ liệu sử dụng): **CELO** (L2, ~600–840 nghìn DAU nhờ MiniPay), **MINA** (Mesa lên mainnet 2026-09-03), **INJ** (Vulcan, IIP-677, Veyra năm 2026), **FLOW** (Forte; nhưng bị khai thác 3,9 triệu USD ngày 27/12/2025), **HIVE** (HF28 tháng 11/2025), **AR** (AO mainnet 2/2025), **CFX** (Conflux 3.0 và stablecoin AxCNH năm 2025), **ARDR** (hard fork chuyển Nxt 1/2/2026, nhưng đã bị Binance hủy niêm yết). Có tín hiệu suy yếu hoặc báo động: **STEEM** (lõi không có bản phát hành lớn nào từ giữa 2020), **THETA** (vụ kiện người tố giác cáo buộc gian lận, 12/2025), **KSM** (bị gỡ margin/futures, tin đồn sáp nhập vào Polkadot), **ROSE** (tự thừa nhận thiếu ứng dụng đột phá, TVL DeFi rất nhỏ), **KAVA** (chủ yếu tin AI/roadmap, nguồn yếu). Không tìm được số lượng dev theo chuỗi trong báo cáo Electric Capital cho các coin này.
+
+### Cited Findings
+**Bối cảnh chung**
+- Báo cáo Electric Capital 2025 (tháng 1–9/2025) chỉ nêu các hệ lớn (Ethereum 31.869 dev hoạt động, Solana 17.708, Bitcoin 11.036). Polkadot được nhắc là "hệ sinh thái hoạt động" nhưng không có số liệu riêng cho KSM, FLOW, MINA, INJ trong kết quả tìm được. — [Cointelegraph](https://cointelegraph.com/news/ethereum-attracted-16k-new-developers-9-months); [Developer Report](https://www.developerreport.com/developer-report)
+
+**INJ**
+- Năm 2026 có nhiều bản nâng cấp: IIP-619 (2/2026, mở rộng EVM), Vulcan (6/2026, oracle cho RWA/stablecoin), IIP-677 v1.20.3 (2026-07-29, 72% đồng thuận), Veyra (công bố 25/11/2026, hạ tầng RWA cho tổ chức). — [crypto.news](https://crypto.news/injective-activates-veyra-upgrade-to-expand-institutional-rwa-infrastructure); [FXStreet](https://www.fxstreet.com/cryptocurrencies/news/injective-token-surges-over-13-following-the-approval-of-the-mainnet-upgrade-proposal-202602190524); [DEXTools](https://www.dextools.io/news/injective-vulcan-mainnet-upgrade-oracle-rwa-june-2026-ja)
+- Tâm lý: lẫn lộn. Giá kẹt ở vùng 3–5 USD gần cả năm 2026 khiến một số người cho rằng phát triển đã chậm lại. Cộng thêm việc đóng mã nguồn lõi từ 9/2026 (xem Câu hỏi 3). — [Coinpedia](https://coinpedia.org/news/inj-price-stays-quiet-as-injective-pushes-major-interoperability-upgrade/)
+
+**KAVA**
+- Roadmap 2026 (công bố 2/3/2026): thanh khoản USDT, sản phẩm tài chính token hóa, hạ tầng AI. Kava AI ra mắt trên BNB Chain. — [OurCryptoTalk](https://ourcryptotalk.com/news/kava-2026-roadmap-usdt-rwa-ai-expansion); [AlexaBlockchain](https://alexablockchain.com/kava-ai-launches-on-bnb-chain/)
+- Cờ đỏ chưa xác minh: theo một trang AI của CMC, Bitfinex đã hủy niêm yết KAVA (23/6/2026). Repo vẫn có commit tháng 11–12/2026. — [CoinMarketCap AI (cs)](https://coinmarketcap.com/cs/cmc-ai/kava/latest-updates/)
+- Tâm lý: trung tính/yếu. Ít báo chí uy tín đưa tin, phần lớn là các bản tóm tắt do AI viết.
+
+**ROSE (Oasis)**
+- ROFL (tính toán off-chain có thể kiểm chứng, nhắm tới AI) lên mainnet tháng 7/2025. Các mốc 2026 (chợ ứng dụng ROFL, hỗ trợ GPU TEE) chưa được xác nhận là đã hoàn thành. — [Coin Edition](https://coinedition.com/prediccion-de-precios-oasis-2026-rofl-trustless-aws-y-franklin-templeton-pilot-target-004-006/); [CoinMarketCap AI (de)](https://coinmarketcap.com/de/cmc-ai/oasis-network/latest-updates/)
+- Tháng 4/2026, foundation thừa nhận "mảnh ghép còn thiếu là một ứng dụng đột phá cho người dùng phổ thông" và chuyển sang tự xây sản phẩm. TVL DeFi trên Sapphire dưới 1 triệu USD (DeFiLlama, 5/2026). — [Securities.io](https://www.securities.io/de/investing-in-the-oasis-network/); [Yellow.com (ko)](https://yellow.com/ko/asset/rose)
+- Tâm lý: lẫn lộn. Công nghệ bảo mật dữ liệu được đánh giá cao nhưng người dùng ít.
+
+**CELO**
+- Hoạt động sử dụng mạnh nhất nhóm: DAU đỉnh 840 nghìn (3/2026), hơn 700 nghìn DAU (cập nhật MiniPay Q1/2026), hơn 16 triệu ví MiniPay được kích hoạt, hơn 470 triệu giao dịch, hơn 65 tỷ USD khối lượng stablecoin kể từ khi chuyển sang L2. Số liệu do dự án và đối tác tự báo cáo. — [Celo Forum: MiniPay Update Q1 2026](https://forum.celo.org/t/minipay-update-q1-2026/13273); [growthepie: Celo L2 Anniversary](https://api.growthepie.com/v1/quick-bites/celo-l2-anniversary/Celo%20L2%20Anniversary.pdf); [FF News](https://ffnews.com/news/celo-goes-live-on-bridge-bringing-one-of-cryptos-most-active-stablecoin-networks-to-the-stripe-owned-platform)
+- Tâm lý: tích cực về mức sử dụng thực (stablecoin ở thị trường mới nổi), nhưng token CELO không còn là tài sản L1. — [Celo newsletter 2025 recap](https://newsletter.celo.org/p/2025-recap-while-crypto-talked-celo-delivered)
+
+**MINA**
+- Bản nâng cấp Mesa (4 MIP) được cộng đồng bỏ phiếu thông qua (12/2025), devnet 2026-08-19, **mainnet 2026-09-03**. Tức roadmap có được giao, dù chậm so với kế hoạch. — [Mina docs: Mesa](https://docs.minaprotocol.com/network-upgrades/mesa); [Mina blog: Road to Mesa](https://minaprotocol.com/blog/road-to-mesa-feb-2026)
+- Mina Foundation đã giao trách nhiệm vận hành cho o1Labs, và o1Labs nói roadmap 2025 không còn phản ánh ưu tiên. Đây là thay đổi về tổ chức cần theo dõi. — [o1Labs](https://www.o1labs.org/blog/roadmap-update)
+- Tâm lý: lẫn lộn. Công nghệ ZK được tôn trọng nhưng hệ sinh thái nhỏ.
+
+**FLOW**
+- Bản nâng cấp Forte (Actions/Agents) đã lên mainnet (mục tiêu 22/10/2025). — [Flow: Forte](https://flow.com/forte)
+- **Sự cố lớn**: ngày 27/12/2025 bị khai thác 3,9 triệu USD do lỗi runtime Cadence cho phép nhân bản token. Mạng phải dừng, giá FLOW giảm hơn 40%. Kế hoạch rollback gây tranh cãi vì "đánh úp" đối tác nên đã bị hủy. Dịch vụ cho người dùng HTX khôi phục 11/2/2026. — [Flow post-mortem](https://flow.com/post/dec-27-technical-post-mortem); [The Block (giá giảm 40%)](https://www.theblock.co/post/383796/flow-blockchain-probes-security-incident-as-flow-token-plunges-over-40); [The Block (rollback)](https://www.theblock.co/post/383808/flows-controversial-planned-rollback-to-undo-3-9-million-exploit-blindsided-some-partners); [Flow/HTX](https://flow.com/post/flow-and-htx-confirm-full-protection-of-user-assets-restore-full-flow-services-following-security-resolution)
+- Phản ứng sau sự cố: Foundation mua lại và đốt 50 triệu FLOW (2/2026). — [Flow blog](https://flow.com/post/flow-foundation-a-commitment-to-flow)
+- Tâm lý: tiêu cực sau sự cố và tranh cãi về rollback (vấn đề phi tập trung), có phục hồi một phần nhờ buyback.
+
+**CFX (Conflux)**
+- Conflux 3.0 (dự kiến 8/2025, hơn 15.000 TPS, gọi agent AI on-chain) và stablecoin nhân dân tệ offshore AxCNH (AnchorX, phục vụ thanh toán Vành đai và Con đường). CFX tăng ~57% khi công bố. — [Cointelegraph](https://cointelegraph.com/news/conflux-launches-yuan-stablecoin-and-blockchain-upgrade); [The Block](https://www.theblock.co/post/363545/conflux-plans-offshore-yuan-stablecoin); [CoinMarketCap Academy](https://coinmarketcap.com/academy/article/stablecoin-news-cfx-surges-57percent-on-offshore-yuan-stablecoin-and-conflux-30-upgrade-plans)
+- Không tìm được tin năm 2026. Tâm lý: tích cực theo chủ đề ("chuỗi tuân thủ quy định của Trung Quốc"), nhưng phụ thuộc chính sách.
+
+**KSM (Kusama)**
+- Chương trình Kusama Vision (Web3 Foundation cam kết 10 triệu DOT từ 7/2025) bắt đầu từ 1/2026, tài trợ ZK, proof-of-personhood, nghệ thuật. — [Polkadot Digest 14/1/2026](https://forum.polkadot.network/t/polkadot-digest-14-january-2026/16696)
+- Cờ đỏ: Binance và KuCoin gỡ KSM khỏi margin/futures (1/2026). Có tin đồn chưa xác nhận về việc sáp nhập Kusama vào Polkadot (4/2026). — [CoinMarketCap AI: Kusama](https://coinmarketcap.com/cmc-ai/kusama/latest-updates)
+- Tâm lý: lẫn lộn hoặc tiêu cực về token (lạm phát cao, đề xuất giảm lạm phát bị bác), nhưng vẫn có chỗ đứng là mạng thử nghiệm của Polkadot.
+
+**AR (Arweave)**
+- AO mainnet ra mắt 2025-02-08 cùng token AO. Có hơn 700 triệu USD tài sản được bridge trước. — [The Block](https://www.theblock.co/post/339450/arweaves-computing-platform-ao-goes-live-on-mainnet)
+- Các tin năm 2026 (bundler HyperBEAM từ 2/2026, Permaweb Names 1/6/2026, lưu trữ dữ liệu y tế/DNA) chỉ có nguồn tổng hợp, chưa xác minh. — [CoinMarketCap AI (it)](https://coinmarketcap.com/it/cmc-ai/arweave/latest-updates/); [KuCoin](https://www.kucoin.com/knowledge-base/Concepts/what-is-arweave-ar)
+- Tâm lý: tích cực về công nghệ (lưu trữ vĩnh viễn, gần như độc quyền ngách), nhưng token AO tách riêng có thể làm loãng câu chuyện giá trị của AR. (Đây là suy luận.)
+
+**THETA**
+- **Tranh cãi**: tháng 12/2025, hai cựu lãnh đạo (Jerry Kowal, Andrea Berry) kiện Theta Labs, công ty mẹ Sliver VR và CEO Mitch Liu, cáo buộc thao túng thị trường, pump-and-dump và quảng bá sai về các quan hệ đối tác (kể cả Google). Theta Labs bác bỏ, chưa có phán quyết. — [Bloomberg Law](https://news.bloomberglaw.com/litigation/crypto-company-theta-labs-sued-by-former-employees-over-fraud); [Decrypt](https://decrypt.co/352671/former-theta-executives-accuse-crypto-firms-ceo-fraud-retaliation)
+- EdgeCloud (đám mây GPU lai) có nâng cấp lên H200 (12/2025). Commit cuối của repo ledger là 2026-09-17. — [Yahoo Finance](https://finance.yahoo.com/news/former-theta-executives-accuse-crypto-045510956.html)
+- Tâm lý: tiêu cực (vụ kiện cộng với giá giảm sâu).
+
+**HIVE**
+- HF28 ngày 19/11/2025 (tối ưu hóa và tiện ích). Bản hived 1.28.10 phát hành 3/12/2026. Roadmap Q3/2026 tập trung phân phối node. — [Hive 2025 recap](https://hive.blog/happynewyear2026/@hiveio/hive-reflects-on-2025-a-year-of-relentless-building); [hive.io roadmap](https://hive.io/roadmap)
+- HIVE chạm đáy lịch sử (một thread cộng đồng có 164 bình luận). Lượng người chơi Splinterlands giảm mạnh (6/2026, không có số liệu cụ thể). — [HiveToday #86](https://hive.blog/86/@hivetoday/86); [Publish0x](https://www.publish0x.com/cryptominute/how-is-player-activity-in-splinterlands-xgnzdvk)
+- Tâm lý: cộng đồng nhỏ nhưng trung thành và tự quản tốt (không có công ty đứng sau). Thị trường thì tiêu cực (ATL, lạm phát thực tế cao).
+
+**STEEM**
+- Lõi blockchain "không có bản phát hành lớn nào kể từ giữa 2020" (CMC AI, 4/2026). Hoạt động chủ yếu đến từ các cuộc thi và chương trình curator. — [CoinMarketCap AI: Steem](https://coinmarketcap.com/cmc-ai/steem/latest-updates/)
+- Lịch sử: Justin Sun/Tron mua Steemit đầu năm 2020, đội dev gốc rời đi, cộng đồng hard fork sang Hive. Hoạt động người dùng giảm dần, chỉ còn trụ ở châu Phi (TechCabal 7/2025). — [The Block](https://www.theblock.co/amp/post/59079/steem-community-plans-hard-fork-to-expel-justin-suns-steemit); [TechCabal](https://techcabal.com/2025/07/25/steemit-crypto-adoption-in-africa/)
+- Tâm lý: tiêu cực (tập trung quyền lực, không phát triển).
+
+**ARDR**
+- Phát triển vẫn tiếp tục: Ardor v2.6.0 hard fork ngày 2026-02-01 đưa Nxt thành child chain. Có v2.6.1 và v2.6.2 (bản vá bắt buộc) và block explorer chính thức (3/2026). — [Jelurida press](https://www.jelurida.com/press?page=1)
+- Binance công bố hủy niêm yết ngày 26/6/2026, giá giảm ~8%. — [COINOTAG](https://en.coinotag.com/binance-delist-ardor-ardr-july-10-four-token-purge)
+- Tâm lý: tiêu cực về thị trường (mất sàn lớn), cộng đồng rất nhỏ.
+
+### Inferences
+- Theo tiêu chí "còn sống thật" (không chỉ có commit): CELO > MINA ≈ INJ ≈ HIVE ≈ AR > FLOW (sống nhưng tổn thương uy tín) ≈ CFX > ROSE ≈ KAVA > KSM (tương lai bất định) > THETA (rủi ro pháp lý) > ARDR (sống nhưng rời Binance) > STEEM (gần như đứng yên).
+- Các cờ đỏ ảnh hưởng trực tiếp tới nhà đầu tư Việt Nam qua Binance: ARDR (đã hủy niêm yết), KSM (mất margin/futures, dấu hiệu Binance giảm ưu tiên), THETA (vụ kiện), FLOW (tiền lệ dừng mạng và suýt rollback).
+
+### Gaps
+- Không có số lượng dev theo từng chuỗi trong Electric Capital (developerreport.com không tải được trong ngân sách).
+- Thiếu số liệu TVL/địa chỉ hoạt động cho INJ, KAVA, MINA, FLOW, CFX, KSM, AR (DeFiLlama và Artemis chưa được truy cập).
+- Tin năm 2026 về KAVA, ROSE, AR chủ yếu từ trang tóm tắt AI của CoinMarketCap, độ tin cậy thấp. Chưa có tin năm 2026 về Conflux 3.0/AxCNH.
+- Chưa có cập nhật về tiến trình vụ kiện của Theta năm 2026.
